@@ -1,0 +1,1707 @@
+{
+  "AADX": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "Applied Aerospace & Defense, Inc.",
+    "sector": "Industrials"
+  },
+  "AAPG": {
+    "industry": "Biotechnology",
+    "profile_name": "Ascentage Pharma Group Internat",
+    "sector": "Healthcare"
+  },
+  "AARD": {
+    "industry": "Biotechnology",
+    "profile_name": "Aardvark Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "ABVX": {
+    "industry": "Biotechnology",
+    "profile_name": "ABIVAX Soci\u00e9t\u00e9 Anonyme",
+    "sector": "Healthcare"
+  },
+  "ACCV": {
+    "industry": "Electrical Equipment & Parts",
+    "profile_name": "Accelevation Holdings Corp.",
+    "sector": "Industrials"
+  },
+  "ACLX": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "ACOG": {
+    "industry": "Biotechnology",
+    "profile_name": "Alpha Cognition Inc. Common Stock",
+    "sector": "Healthcare"
+  },
+  "ACRV": {
+    "industry": "Biotechnology",
+    "profile_name": "Acrivon Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "ADRX": {
+    "industry": "Biotechnology",
+    "profile_name": "ADARx Pharmaceuticals, Inc.",
+    "sector": "Healthcare"
+  },
+  "AERO": {
+    "industry": "Airlines",
+    "profile_name": "Grupo Aeromexico, S.A.B. de C.V",
+    "sector": "Industrials"
+  },
+  "AESI": {
+    "industry": null,
+    "profile_name": "Atlas Energy Solutions Inc.",
+    "sector": null
+  },
+  "AGBK": {
+    "industry": "Banks - Regional",
+    "profile_name": "Agi Inc.",
+    "sector": "Financial Services"
+  },
+  "AGMB": {
+    "industry": "Biotechnology",
+    "profile_name": "AgomAb Therapeutics NV",
+    "sector": "Healthcare"
+  },
+  "AHL": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "AHR": {
+    "industry": "REIT - Healthcare Facilities",
+    "profile_name": "American Healthcare REIT, Inc.",
+    "sector": "Real Estate"
+  },
+  "AII": {
+    "industry": "Insurance - Property & Casualty",
+    "profile_name": "American Integrity Insurance Group, Inc.",
+    "sector": "Financial Services"
+  },
+  "AIRE": {
+    "industry": "Real Estate Services",
+    "profile_name": "reAlpha Tech Corp.",
+    "sector": "Real Estate"
+  },
+  "AIRO": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "AIRO Group Holdings, Inc.",
+    "sector": "Industrials"
+  },
+  "AKTS": {
+    "industry": "Biotechnology",
+    "profile_name": "Aktis Oncology, Inc.",
+    "sector": "Healthcare"
+  },
+  "ALAB": {
+    "industry": "Semiconductors",
+    "profile_name": "Astera Labs, Inc.",
+    "sector": "Technology"
+  },
+  "ALH": {
+    "industry": "Furnishings, Fixtures & Appliances",
+    "profile_name": "Alliance Laundry Holdings Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "ALMR": {
+    "industry": "Medical Devices",
+    "profile_name": "Alamar Biosciences, Inc.",
+    "sector": "Healthcare"
+  },
+  "ALMS": {
+    "industry": "Biotechnology",
+    "profile_name": "Alumis Inc.",
+    "sector": "Healthcare"
+  },
+  "AMBQ": {
+    "industry": "Semiconductors",
+    "profile_name": "Ambiq Micro, Inc.",
+    "sector": "Technology"
+  },
+  "AMLX": {
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "profile_name": "Amylyx Pharmaceuticals, Inc.",
+    "sector": "Healthcare"
+  },
+  "AMV": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "ANDG": {
+    "industry": "Personal Services",
+    "profile_name": "Andersen Group Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "ANL": {
+    "industry": "Biotechnology",
+    "profile_name": "Adlai Nortye Group Ltd.",
+    "sector": "Healthcare"
+  },
+  "ANRO": {
+    "industry": "Biotechnology",
+    "profile_name": "Alto Neuroscience, Inc.",
+    "sector": "Healthcare"
+  },
+  "ANTX": {
+    "industry": "Biotechnology",
+    "profile_name": "AN2 Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "APC": {
+    "industry": "Oil & Gas Refining & Marketing",
+    "profile_name": "ARKO Petroleum Corp.",
+    "sector": "Energy"
+  },
+  "APGE": {
+    "industry": "Biotechnology",
+    "profile_name": "Apogee Therapeutics Inc",
+    "sector": "Healthcare"
+  },
+  "APMD": {
+    "industry": "Biotechnology",
+    "profile_name": "Apnimed, Inc.",
+    "sector": "Healthcare"
+  },
+  "ARDT": {
+    "industry": "Medical Care Facilities",
+    "profile_name": "Ardent Health, Inc.",
+    "sector": "Healthcare"
+  },
+  "ARHS": {
+    "industry": "Specialty Retail",
+    "profile_name": "Arhaus, Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "ARM": {
+    "industry": "Semiconductors",
+    "profile_name": "Arm Holdings plc",
+    "sector": "Technology"
+  },
+  "ARTV": {
+    "industry": "Biotechnology",
+    "profile_name": "Artiva Biotherapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "ARX": {
+    "industry": "Insurance Brokers",
+    "profile_name": "Accelerant Holdings",
+    "sector": "Financial Services"
+  },
+  "ARXS": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "Arxis, Inc.",
+    "sector": "Industrials"
+  },
+  "AS": {
+    "industry": "Leisure",
+    "profile_name": "Amer Sports, Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "ASIC": {
+    "industry": "Insurance - Property & Casualty",
+    "profile_name": "Ategrity Specialty Insurance Co",
+    "sector": "Financial Services"
+  },
+  "ASPE": {
+    "industry": "Biotechnology",
+    "profile_name": "Aspen Neuroscience, Inc.",
+    "sector": "Healthcare"
+  },
+  "ATAT": {
+    "industry": "Lodging",
+    "profile_name": "Atour Lifestyle Holdings Limited",
+    "sector": "Consumer Cyclical"
+  },
+  "ATMU": {
+    "industry": "Auto Parts",
+    "profile_name": "Atmus Filtration Technologies Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "ATTO": {
+    "industry": "Biotechnology",
+    "profile_name": "Attovia Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "AUGO": {
+    "industry": "Gold",
+    "profile_name": "Aura Minerals Inc.",
+    "sector": "Basic Materials"
+  },
+  "AUNA": {
+    "industry": "Medical Care Facilities",
+    "profile_name": "Auna SA",
+    "sector": "Healthcare"
+  },
+  "AVBP": {
+    "industry": "Biotechnology",
+    "profile_name": "ArriVent BioPharma, Inc.",
+    "sector": "Healthcare"
+  },
+  "AVEX": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "AEVEX Corp.",
+    "sector": "Industrials"
+  },
+  "AVLN": {
+    "industry": "Biotechnology",
+    "profile_name": "Avalyn Pharma Inc.",
+    "sector": "Healthcare"
+  },
+  "AVR": {
+    "industry": "Medical Devices",
+    "profile_name": "Anteris Technologies Global Corp.",
+    "sector": "Healthcare"
+  },
+  "BBNX": {
+    "industry": "Medical Devices",
+    "profile_name": "Beta Bionics, Inc.",
+    "sector": "Healthcare"
+  },
+  "BBTX": {
+    "industry": "Biotechnology",
+    "profile_name": "Bambusa Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "BCAX": {
+    "industry": "Biotechnology",
+    "profile_name": "Bicara Therapeutics Inc.",
+    "sector": "Healthcare"
+  },
+  "BETA": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "BETA Technologies, Inc.",
+    "sector": "Industrials"
+  },
+  "BGXX": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "BIOA": {
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "profile_name": "BioAge Labs, Inc.",
+    "sector": "Healthcare"
+  },
+  "BIRD": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "Smartbird, Inc",
+    "sector": "Technology"
+  },
+  "BIRK": {
+    "industry": "Footwear & Accessories",
+    "profile_name": "Birkenstock Holding plc",
+    "sector": "Consumer Cyclical"
+  },
+  "BKV": {
+    "industry": "Oil & Gas E&P",
+    "profile_name": "BKV Corporation",
+    "sector": "Energy"
+  },
+  "BLCO": {
+    "industry": "Medical Instruments & Supplies",
+    "profile_name": "Bausch + Lomb Corporation",
+    "sector": "Healthcare"
+  },
+  "BLLN": {
+    "industry": "Diagnostics & Research",
+    "profile_name": "BillionToOne, Inc.",
+    "sector": "Healthcare"
+  },
+  "BLSH": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "Bullish",
+    "sector": "Technology"
+  },
+  "BLSM": {
+    "industry": "Biotechnology",
+    "profile_name": "BlossomHill Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "BLZE": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "Backblaze, Inc.",
+    "sector": "Technology"
+  },
+  "BOBS": {
+    "industry": "Specialty Retail",
+    "profile_name": "Bob's Discount Furniture, Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "BOLD": {
+    "industry": "Biotechnology",
+    "profile_name": "Boundless Bio, Inc.",
+    "sector": "Healthcare"
+  },
+  "BOW": {
+    "industry": "Insurance - Property & Casualty",
+    "profile_name": "Bowhead Specialty Holdings Inc.",
+    "sector": "Financial Services"
+  },
+  "BRCB": {
+    "industry": "Restaurants",
+    "profile_name": "Black Rock Coffee Bar, Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "BRVE": {
+    "industry": "Biotechnology",
+    "profile_name": "Braveheart Bio, Inc.",
+    "sector": "Healthcare"
+  },
+  "BRZE": {
+    "industry": "Software - Application",
+    "profile_name": "Braze, Inc.",
+    "sector": "Technology"
+  },
+  "BSP": {
+    "industry": "Software - Application",
+    "profile_name": "Bending Spoons S.p.A.",
+    "sector": "Technology"
+  },
+  "BTGO": {
+    "industry": "Capital Markets",
+    "profile_name": "BitGo Holdings, Inc.",
+    "sector": "Financial Services"
+  },
+  "BTSG": {
+    "industry": "Health Information Services",
+    "profile_name": "BrightSpring Health Services, Inc.",
+    "sector": "Healthcare"
+  },
+  "BVFL": {
+    "industry": "Banks - Regional",
+    "profile_name": "BV Financial, Inc.",
+    "sector": "Financial Services"
+  },
+  "BXDC": {
+    "industry": "REIT - Specialty",
+    "profile_name": "Blackstone Digital Infrastructure Trust Inc.",
+    "sector": "Real Estate"
+  },
+  "CAEP": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "CAES": {
+    "industry": "Shell Companies",
+    "profile_name": "Cantor Equity Partners VII, Inc.",
+    "sector": "Financial Services"
+  },
+  "CAI": {
+    "industry": "Biotechnology",
+    "profile_name": "Caris Life Sciences, Inc.",
+    "sector": "Healthcare"
+  },
+  "CAMP": {
+    "industry": "Biotechnology",
+    "profile_name": "CAMP4 THERAPEUTICS CORPORATION",
+    "sector": "Healthcare"
+  },
+  "CARL": {
+    "industry": "Health Information Services",
+    "profile_name": "Carlsmed, Inc.",
+    "sector": "Healthcare"
+  },
+  "CART": {
+    "industry": "Internet Retail",
+    "profile_name": "Maplebear Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "CAVA": {
+    "industry": "Restaurants",
+    "profile_name": "CAVA Group, Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "CBC": {
+    "industry": "Banks - Regional",
+    "profile_name": "Central Bancompany, Inc.",
+    "sector": "Financial Services"
+  },
+  "CBK": {
+    "industry": "Banks - Regional",
+    "profile_name": "Commercial Bancgroup, Inc.",
+    "sector": "Financial Services"
+  },
+  "CBLL": {
+    "industry": "Medical Devices",
+    "profile_name": "CeriBell, Inc.",
+    "sector": "Healthcare"
+  },
+  "CBRS": {
+    "industry": "Semiconductors",
+    "profile_name": "Cerebras Systems Inc.",
+    "sector": "Technology"
+  },
+  "CDNL": {
+    "industry": "Engineering & Construction",
+    "profile_name": "Cardinal Infrastructure Group Inc.",
+    "sector": "Industrials"
+  },
+  "CDRE": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "Cadre Holdings, Inc.",
+    "sector": "Industrials"
+  },
+  "CEP": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "CEPF": {
+    "industry": "Shell Companies",
+    "profile_name": "Cantor Equity Partners IV, Inc.",
+    "sector": "Financial Services"
+  },
+  "CEPO": {
+    "industry": "Shell Companies",
+    "profile_name": "Cantor Equity Partners I, Inc.",
+    "sector": "Financial Services"
+  },
+  "CEPS": {
+    "industry": "Shell Companies",
+    "profile_name": "Cantor Equity Partners VI, Inc.",
+    "sector": "Financial Services"
+  },
+  "CEPT": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "CEPV": {
+    "industry": "Shell Companies",
+    "profile_name": "Cantor Equity Partners V, Inc.",
+    "sector": "Financial Services"
+  },
+  "CGON": {
+    "industry": "Biotechnology",
+    "profile_name": "CG Oncology, Inc.",
+    "sector": "Healthcare"
+  },
+  "CHA": {
+    "industry": "Restaurants",
+    "profile_name": "Chagee Holdings Limited",
+    "sector": "Consumer Cyclical"
+  },
+  "CHYM": {
+    "industry": "Software - Application",
+    "profile_name": "Chime Financial, Inc.",
+    "sector": "Technology"
+  },
+  "CIAN": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "CINC": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "CINT": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "CI&T Inc.",
+    "sector": "Technology"
+  },
+  "CMTG": {
+    "industry": "REIT - Mortgage",
+    "profile_name": "Claros Mortgage Trust, Inc.",
+    "sector": "Real Estate"
+  },
+  "COAG": {
+    "industry": "Biotechnology",
+    "profile_name": "Hemab Therapeutics Holdings, Inc.",
+    "sector": "Healthcare"
+  },
+  "CON": {
+    "industry": "Medical Care Facilities",
+    "profile_name": "Concentra Group Holdings Parent, Inc.",
+    "sector": "Healthcare"
+  },
+  "CRBG": {
+    "industry": "Asset Management",
+    "profile_name": "Corebridge Financial, Inc.",
+    "sector": "Financial Services"
+  },
+  "CRCL": {
+    "industry": "Capital Markets",
+    "profile_name": "Circle Internet Group",
+    "sector": "Financial Services"
+  },
+  "CRDO": {
+    "industry": "Semiconductors",
+    "profile_name": "Credo Technology Group Holding Ltd",
+    "sector": "Technology"
+  },
+  "CRGX": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "CRWV": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "CoreWeave, Inc.",
+    "sector": "Technology"
+  },
+  "CSQR": {
+    "industry": "Information Technology Services",
+    "profile_name": "Csquare, Inc.",
+    "sector": "Technology"
+  },
+  "CTNM": {
+    "industry": "Biotechnology",
+    "profile_name": "Contineum Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "CTRI": {
+    "industry": "Utilities - Regulated Gas",
+    "profile_name": "Centuri Holdings, Inc.",
+    "sector": "Utilities"
+  },
+  "CTY": {
+    "industry": "Biotechnology",
+    "profile_name": "City Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "DPC": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "DPC Holdings PLC",
+    "sector": "Industrials"
+  },
+  "DSC": {
+    "industry": "Auto & Truck Dealerships",
+    "profile_name": "DSC Holdings Ltd.",
+    "sector": "Consumer Cyclical"
+  },
+  "ECBK": {
+    "industry": "Banks - Regional",
+    "profile_name": "ECB Bancorp, Inc.",
+    "sector": "Financial Services"
+  },
+  "EE": {
+    "industry": "Oil & Gas Midstream",
+    "profile_name": "Excelerate Energy, Inc.",
+    "sector": "Energy"
+  },
+  "EIKN": {
+    "industry": "Biotechnology",
+    "profile_name": "Eikon Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "ELMT": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "The Elmet Group Co.",
+    "sector": "Industrials"
+  },
+  "ENLT": {
+    "industry": "Utilities - Renewable",
+    "profile_name": "Enlight Renewable Energy Ltd",
+    "sector": "Utilities"
+  },
+  "EQPT": {
+    "industry": "Rental & Leasing Services",
+    "profile_name": "EquipmentShare.com Inc.",
+    "sector": "Industrials"
+  },
+  "EQVU": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "EROC": {
+    "industry": "Specialty Industrial Machinery",
+    "profile_name": "ERock, Inc.",
+    "sector": "Industrials"
+  },
+  "EROK": {
+    "industry": "Oil & Gas Equipment & Services",
+    "profile_name": "EagleRock Land LLC",
+    "sector": "Energy"
+  },
+  "ETOR": {
+    "industry": "Capital Markets",
+    "profile_name": "eToro Group Ltd.",
+    "sector": "Financial Services"
+  },
+  "ETRA": {
+    "industry": "Biotechnology",
+    "profile_name": "Electra Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "EVMN": {
+    "industry": "Biotechnology",
+    "profile_name": "Evommune, Inc.",
+    "sector": "Healthcare"
+  },
+  "EVO": {
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "profile_name": "Evotec SE",
+    "sector": "Healthcare"
+  },
+  "EXFY": {
+    "industry": "Software - Application",
+    "profile_name": "Expensify, Inc.",
+    "sector": "Technology"
+  },
+  "FBLA": {
+    "industry": "Banks - Regional",
+    "profile_name": "FB Bancorp, Inc.",
+    "sector": "Financial Services"
+  },
+  "FBLG": {
+    "industry": "Biotechnology",
+    "profile_name": "FibroBiologics, Inc.",
+    "sector": "Healthcare"
+  },
+  "FCBM": {
+    "industry": "Banks - Regional",
+    "profile_name": "First Carolina Financial Services, Inc.",
+    "sector": "Financial Services"
+  },
+  "FDSB": {
+    "industry": "Banks - Regional",
+    "profile_name": "Fifth District Bancorp, Inc.",
+    "sector": "Financial Services"
+  },
+  "FIG": {
+    "industry": "Software - Application",
+    "profile_name": "Figma, Inc.",
+    "sector": "Technology"
+  },
+  "FIGR": {
+    "industry": "Capital Markets",
+    "profile_name": "Figure Technology Solutions, Inc.",
+    "sector": "Financial Services"
+  },
+  "FIHL": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "FLOC": {
+    "industry": "Oil & Gas Equipment & Services",
+    "profile_name": "Flowco Holdings Inc.",
+    "sector": "Energy"
+  },
+  "FLX": {
+    "industry": "Integrated Freight & Logistics",
+    "profile_name": "BingEx Limited",
+    "sector": "Industrials"
+  },
+  "FLY": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "Firefly Aerospace Inc.",
+    "sector": "Industrials"
+  },
+  "FOIL": {
+    "industry": "Electrical Equipment & Parts",
+    "profile_name": "Londian Wason New Energy Tech Inc.",
+    "sector": "Industrials"
+  },
+  "FPS": {
+    "industry": "Electrical Equipment & Parts",
+    "profile_name": "Forgent Power Solutions, Inc.",
+    "sector": "Industrials"
+  },
+  "FRBT": {
+    "industry": "Banks - Diversified",
+    "profile_name": "Forbright, Inc.",
+    "sector": "Financial Services"
+  },
+  "FRMI": {
+    "industry": "REIT - Specialty",
+    "profile_name": "Fermi Inc.",
+    "sector": "Real Estate"
+  },
+  "FRVO": {
+    "industry": "Utilities - Renewable",
+    "profile_name": "Fervo Energy Company",
+    "sector": "Utilities"
+  },
+  "FVR": {
+    "industry": "REIT - Diversified",
+    "profile_name": "FrontView REIT, Inc.",
+    "sector": "Real Estate"
+  },
+  "GAUZ": {
+    "industry": "Electronic Components",
+    "profile_name": "Gauzy Ltd.",
+    "sector": "Technology"
+  },
+  "GEMI": {
+    "industry": "Capital Markets",
+    "profile_name": "Gemini Space Station, Inc.",
+    "sector": "Financial Services"
+  },
+  "GENB": {
+    "industry": "Biotechnology",
+    "profile_name": "Generate Biomedicines, Inc.",
+    "sector": "Healthcare"
+  },
+  "GLOO": {
+    "industry": "Software - Application",
+    "profile_name": "Gloo Holdings, Inc.",
+    "sector": "Technology"
+  },
+  "GMRS": {
+    "industry": "Medical Care Facilities",
+    "profile_name": "GMR Solutions Inc.",
+    "sector": "Healthcare"
+  },
+  "GMTL": {
+    "industry": "Other Precious Metals & Mining",
+    "profile_name": "Guardian Metal Resources PLC",
+    "sector": "Basic Materials"
+  },
+  "GPCR": {
+    "industry": "Biotechnology",
+    "profile_name": "Structure Therapeutics Inc.",
+    "sector": "Healthcare"
+  },
+  "GRDN": {
+    "industry": "Medical Care Facilities",
+    "profile_name": "Guardian Pharmacy Services, Inc.",
+    "sector": "Healthcare"
+  },
+  "GUTS": {
+    "industry": "Biotechnology",
+    "profile_name": "Fractyl Health, Inc.",
+    "sector": "Healthcare"
+  },
+  "HAWK": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "HawkEye 360, Inc.",
+    "sector": "Industrials"
+  },
+  "HCP": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "HDL": {
+    "industry": "Restaurants",
+    "profile_name": "Super Hi International Holding Ltd.",
+    "sector": "Consumer Cyclical"
+  },
+  "HG": {
+    "industry": "Insurance - Reinsurance",
+    "profile_name": "Hamilton Insurance Group, Ltd.",
+    "sector": "Financial Services"
+  },
+  "HKD": {
+    "industry": "Software - Application",
+    "profile_name": "AMTD Digital Inc.",
+    "sector": "Technology"
+  },
+  "HLVX": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "HLXB": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "HMH": {
+    "industry": "Oil & Gas Equipment & Services",
+    "profile_name": "HMH Holding Inc.",
+    "sector": "Energy"
+  },
+  "HNGE": {
+    "industry": "Health Information Services",
+    "profile_name": "Hinge Health, Inc.",
+    "sector": "Healthcare"
+  },
+  "HSAI": {
+    "industry": "Auto Parts",
+    "profile_name": "Hesai Group",
+    "sector": "Consumer Cyclical"
+  },
+  "HTFL": {
+    "industry": "Health Information Services",
+    "profile_name": "Heartflow, Inc.",
+    "sector": "Healthcare"
+  },
+  "HTZ": {
+    "industry": "Rental & Leasing Services",
+    "profile_name": "Hertz Global Holdings, Inc.",
+    "sector": "Industrials"
+  },
+  "HYNE": {
+    "industry": "Banks - Regional",
+    "profile_name": "Hoyne Bancorp, Inc.",
+    "sector": "Financial Services"
+  },
+  "IAM": {
+    "industry": "Biotechnology",
+    "profile_name": "Iambic Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "IBTA": {
+    "industry": "Software - Application",
+    "profile_name": "Ibotta, Inc.",
+    "sector": "Technology"
+  },
+  "IE": {
+    "industry": "Copper",
+    "profile_name": "Ivanhoe Electric Inc.",
+    "sector": "Basic Materials"
+  },
+  "INGM": {
+    "industry": "Information Technology Services",
+    "profile_name": "Ingram Micro Holding Corporation",
+    "sector": "Technology"
+  },
+  "INIO": {
+    "industry": "Specialty Industrial Machinery",
+    "profile_name": "Innio N.V.",
+    "sector": "Industrials"
+  },
+  "INR": {
+    "industry": "Oil & Gas E&P",
+    "profile_name": "Infinity Natural Resources, Inc.",
+    "sector": "Energy"
+  },
+  "IOBT": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "IOT": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "Samsara Inc.",
+    "sector": "Technology"
+  },
+  "IREN": {
+    "industry": "Capital Markets",
+    "profile_name": "IREN Limited",
+    "sector": "Financial Services"
+  },
+  "ITG": {
+    "industry": "Engineering & Construction",
+    "profile_name": "ITG, Inc.",
+    "sector": "Industrials"
+  },
+  "JAN": {
+    "industry": "REIT - Residential",
+    "profile_name": "Janus Living, Inc.",
+    "sector": "Real Estate"
+  },
+  "JCAP": {
+    "industry": "Credit Services",
+    "profile_name": "Jefferson Capital, Inc.",
+    "sector": "Financial Services"
+  },
+  "JMKE": {
+    "industry": "Restaurants",
+    "profile_name": "Jersey Mike's Subs Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "KARD": {
+    "industry": "Biotechnology",
+    "profile_name": "Kardigan, Inc.",
+    "sector": "Healthcare"
+  },
+  "KGS": {
+    "industry": "Oil & Gas Equipment & Services",
+    "profile_name": "Kodiak Gas Services, Inc.",
+    "sector": "Energy"
+  },
+  "KLAR": {
+    "industry": "Credit Services",
+    "profile_name": "Klarna Group plc",
+    "sector": "Financial Services"
+  },
+  "KLC": {
+    "industry": "Education & Training Services",
+    "profile_name": "KinderCare Learning Companies, Inc.",
+    "sector": "Consumer Defensive"
+  },
+  "KLRA": {
+    "industry": "Biotechnology",
+    "profile_name": "Kailera Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "KMTS": {
+    "industry": "Medical Instruments & Supplies",
+    "profile_name": "Kestra Medical Technologies, Ltd.",
+    "sector": "Healthcare"
+  },
+  "KRMN": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "Karman Holdings Inc.",
+    "sector": "Industrials"
+  },
+  "KSPI": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "Joint Stock Company Kaspi.kz",
+    "sector": "Technology"
+  },
+  "KVUE": {
+    "industry": "Household & Personal Products",
+    "profile_name": "Kenvue Inc",
+    "sector": "Consumer Defensive"
+  },
+  "KVYO": {
+    "industry": "Software - Application",
+    "profile_name": "Klaviyo, Inc.",
+    "sector": "Technology"
+  },
+  "KYTX": {
+    "industry": "Biotechnology",
+    "profile_name": "Kyverna Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "LB": {
+    "industry": "Oil & Gas E&P",
+    "profile_name": "LandBridge Corporation",
+    "sector": "Energy"
+  },
+  "LBRX": {
+    "industry": "Biotechnology",
+    "profile_name": "LB Pharmaceuticals Inc",
+    "sector": "Healthcare"
+  },
+  "LCLN": {
+    "industry": "Capital Markets",
+    "profile_name": "Lincoln International, Inc.",
+    "sector": "Financial Services"
+  },
+  "LFTO": {
+    "industry": "Advertising Agencies",
+    "profile_name": "Liftoff Mobile, Inc.",
+    "sector": "Communication Services"
+  },
+  "LGN": {
+    "industry": "Engineering & Construction",
+    "profile_name": "Legence Corp.",
+    "sector": "Industrials"
+  },
+  "LIAN": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "LIF": {
+    "industry": "Software - Application",
+    "profile_name": "Life360, Inc.",
+    "sector": "Technology"
+  },
+  "LIFE": {
+    "industry": "Insurance Brokers",
+    "profile_name": "Ethos Technologies Inc.",
+    "sector": "Financial Services"
+  },
+  "LIME": {
+    "industry": "Rental & Leasing Services",
+    "profile_name": "Neutron Holdings, Inc.",
+    "sector": "Industrials"
+  },
+  "LINE": {
+    "industry": "REIT - Industrial",
+    "profile_name": "Lineage, Inc.",
+    "sector": "Real Estate"
+  },
+  "LMRI": {
+    "industry": "Medical Devices",
+    "profile_name": "Lumexa Imaging Holdings, Inc.",
+    "sector": "Healthcare"
+  },
+  "LOAR": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "Loar Holdings Inc.",
+    "sector": "Industrials"
+  },
+  "LTGO": {
+    "industry": "Biotechnology",
+    "profile_name": "Latigo Biotherapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "LVLU": {
+    "industry": "Apparel Retail",
+    "profile_name": "Lulu's Fashion Lounge Holdings, Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "LXEO": {
+    "industry": "Biotechnology",
+    "profile_name": "Lexeo Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "LYCA": {
+    "industry": "Biotechnology",
+    "profile_name": "Lycia Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "LYNX": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "Lyntris Inc.",
+    "sector": "Industrials"
+  },
+  "MAIR": {
+    "industry": "Building Products & Equipment",
+    "profile_name": "Madison Air Solutions Corporation",
+    "sector": "Industrials"
+  },
+  "MANE": {
+    "industry": "Biotechnology",
+    "profile_name": "Veradermics, Incorporated",
+    "sector": "Healthcare"
+  },
+  "MAZE": {
+    "industry": "Biotechnology",
+    "profile_name": "Maze Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "MBLY": {
+    "industry": "Auto Parts",
+    "profile_name": "Mobileye Global Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "MBX": {
+    "industry": "Biotechnology",
+    "profile_name": "MBX Biosciences, Inc.",
+    "sector": "Healthcare"
+  },
+  "MDLN": {
+    "industry": "Medical Instruments & Supplies",
+    "profile_name": "Medline Inc.",
+    "sector": "Healthcare"
+  },
+  "MGX": {
+    "industry": "Biotechnology",
+    "profile_name": "Metagenomi Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "MH": {
+    "industry": "Education & Training Services",
+    "profile_name": "McGraw Hill, Inc.",
+    "sector": "Consumer Defensive"
+  },
+  "MIAX": {
+    "industry": "Capital Markets",
+    "profile_name": "Miami International Holdings, Inc.",
+    "sector": "Financial Services"
+  },
+  "MLYS": {
+    "industry": "Biotechnology",
+    "profile_name": "Mineralys Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "MMED": {
+    "industry": "Medical Instruments & Supplies",
+    "profile_name": "MiniMed Group, Inc.",
+    "sector": "Healthcare"
+  },
+  "MNR": {
+    "industry": "Oil & Gas E&P",
+    "profile_name": "Mach Natural Resources LP",
+    "sector": "Energy"
+  },
+  "MNTN": {
+    "industry": "Software - Application",
+    "profile_name": "MNTN, Inc.",
+    "sector": "Technology"
+  },
+  "MOBI": {
+    "industry": "Medical Devices",
+    "profile_name": "Mobia Medical, Inc.",
+    "sector": "Healthcare"
+  },
+  "MPLT": {
+    "industry": "Biotechnology",
+    "profile_name": "MapLight Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "MRX": {
+    "industry": "Capital Markets",
+    "profile_name": "Marex Group Limited",
+    "sector": "Financial Services"
+  },
+  "MTSR": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "MWH": {
+    "industry": "Utilities - Renewable",
+    "profile_name": "SOLV Energy, Inc.",
+    "sector": "Utilities"
+  },
+  "MYNA": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "NARA": {
+    "industry": "Banks - Regional",
+    "profile_name": "Narragansett Bancorp, Inc.",
+    "sector": "Financial Services"
+  },
+  "NAVN": {
+    "industry": "Software - Application",
+    "profile_name": "Navan, Inc.",
+    "sector": "Technology"
+  },
+  "NBBK": {
+    "industry": "Banks - Regional",
+    "profile_name": "NB Bancorp, Inc.",
+    "sector": "Financial Services"
+  },
+  "NHP": {
+    "industry": "REIT - Healthcare Facilities",
+    "profile_name": "National Healthcare Properties, Inc.",
+    "sector": "Real Estate"
+  },
+  "NIQ": {
+    "industry": null,
+    "profile_name": "NIQ Global Intelligence plc",
+    "sector": null
+  },
+  "NMAX": {
+    "industry": "Broadcasting",
+    "profile_name": "Newsmax, Inc.",
+    "sector": "Communication Services"
+  },
+  "NMRA": {
+    "industry": "Biotechnology",
+    "profile_name": "Neumora Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "NP": {
+    "industry": "Insurance Brokers",
+    "profile_name": "Neptune Insurance Holdings Inc.",
+    "sector": "Financial Services"
+  },
+  "NPB": {
+    "industry": "Banks - Regional",
+    "profile_name": "Northpointe Bancshares, Inc.",
+    "sector": "Financial Services"
+  },
+  "NRDS": {
+    "industry": "Internet Content & Information",
+    "profile_name": "NerdWallet, Inc.",
+    "sector": "Communication Services"
+  },
+  "NSTS": {
+    "industry": "Banks - Regional",
+    "profile_name": "NSTS Bancorp Inc",
+    "sector": "Financial Services"
+  },
+  "NTSK": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "Netskope, Inc.",
+    "sector": "Technology"
+  },
+  "NU": {
+    "industry": "Banks - Regional",
+    "profile_name": "Nu Holdings Ltd.",
+    "sector": "Financial Services"
+  },
+  "NXT": {
+    "industry": "Solar",
+    "profile_name": "Nextpower Inc.",
+    "sector": "Technology"
+  },
+  "ODD": {
+    "industry": "Household & Personal Products",
+    "profile_name": "Oddity Tech Ltd.",
+    "sector": "Consumer Defensive"
+  },
+  "ODTX": {
+    "industry": "Biotechnology",
+    "profile_name": "Odyssey Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "OFRM": {
+    "industry": "Packaged Foods",
+    "profile_name": "Once Upon A Farm, PBC",
+    "sector": "Consumer Defensive"
+  },
+  "OIG": {
+    "industry": "Insurance - Property & Casualty",
+    "profile_name": "Orion180 Insurance Group Inc.",
+    "sector": "Financial Services"
+  },
+  "OMDA": {
+    "industry": "Health Information Services",
+    "profile_name": "Omada Health, Inc.",
+    "sector": "Healthcare"
+  },
+  "OS": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "PACS": {
+    "industry": "Medical Care Facilities",
+    "profile_name": "PACS Group, Inc.",
+    "sector": "Healthcare"
+  },
+  "PAL": {
+    "industry": "Integrated Freight & Logistics",
+    "profile_name": "Proficient Auto Logistics, Inc.",
+    "sector": "Industrials"
+  },
+  "PAYP": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "PayPay Corporation",
+    "sector": "Technology"
+  },
+  "PBLS": {
+    "industry": "Biotechnology",
+    "profile_name": "Parabilis Medicines, Inc.",
+    "sector": "Healthcare"
+  },
+  "PCSC": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "PEPG": {
+    "industry": "Biotechnology",
+    "profile_name": "PepGen Inc.",
+    "sector": "Healthcare"
+  },
+  "PFHC": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "PICS": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "PicS N.V.",
+    "sector": "Technology"
+  },
+  "PONY": {
+    "industry": "Information Technology Services",
+    "profile_name": "Pony AI Inc.",
+    "sector": "Technology"
+  },
+  "PPHC": {
+    "industry": "Consulting Services",
+    "profile_name": "Public Policy Holding Company, Inc.",
+    "sector": "Industrials"
+  },
+  "PRME": {
+    "industry": "Biotechnology",
+    "profile_name": "Prime Medicine, Inc.",
+    "sector": "Healthcare"
+  },
+  "PS": {
+    "industry": "Asset Management",
+    "profile_name": "Pershing Square Inc.",
+    "sector": "Financial Services"
+  },
+  "PTRN": {
+    "industry": "Internet Retail",
+    "profile_name": "Pattern Group Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "PXED": {
+    "industry": "Education & Training Services",
+    "profile_name": "Phoenix Education Partners, Inc.",
+    "sector": "Consumer Defensive"
+  },
+  "QNT": {
+    "industry": "Software - Application",
+    "profile_name": "Quantinuum Inc.",
+    "sector": "Technology"
+  },
+  "RACC": {
+    "industry": "Shell Companies",
+    "profile_name": "Research Alliance Corporation III",
+    "sector": "Financial Services"
+  },
+  "RACD": {
+    "industry": "Shell Companies",
+    "profile_name": "Research Alliance Corporation IV",
+    "sector": "Financial Services"
+  },
+  "RAPP": {
+    "industry": "Biotechnology",
+    "profile_name": "Rapport Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "RBRK": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "Rubrik, Inc.",
+    "sector": "Technology"
+  },
+  "RDDT": {
+    "industry": "Internet Content & Information",
+    "profile_name": "Reddit, Inc.",
+    "sector": "Communication Services"
+  },
+  "REA": {
+    "industry": "Other Industrial Metals & Mining",
+    "profile_name": "Rare Earths Americas, Inc.",
+    "sector": "Basic Materials"
+  },
+  "REF": {
+    "industry": "Apparel Retail",
+    "profile_name": "Reformation Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "REFI": {
+    "industry": "REIT - Mortgage",
+    "profile_name": "Chicago Atlantic Real Estate Finance, Inc.",
+    "sector": "Real Estate"
+  },
+  "RGF": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "RIVN": {
+    "industry": "Auto Manufacturers",
+    "profile_name": "Rivian Automotive, Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "RYZB": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "SAIL": {
+    "industry": "Software - Infrastructure",
+    "profile_name": "SailPoint, Inc.",
+    "sector": "Technology"
+  },
+  "SARO": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "StandardAero, Inc.",
+    "sector": "Industrials"
+  },
+  "SBMT": {
+    "industry": "Other Industrial Metals & Mining",
+    "profile_name": "Silver Bow Mining Corp.",
+    "sector": "Basic Materials"
+  },
+  "SCTX": {
+    "industry": "Biotechnology",
+    "profile_name": "Scribe Therapeutics Inc.",
+    "sector": "Healthcare"
+  },
+  "SDHC": {
+    "industry": "Real Estate - Development",
+    "profile_name": "Smith Douglas Homes Corp.",
+    "sector": "Real Estate"
+  },
+  "SEPN": {
+    "industry": "Biotechnology",
+    "profile_name": "Septerna, Inc.",
+    "sector": "Healthcare"
+  },
+  "SEV": {
+    "industry": null,
+    "profile_name": "Aptera Motors Corp.",
+    "sector": null
+  },
+  "SFD": {
+    "industry": "Packaged Foods",
+    "profile_name": "Smithfield Foods, Inc.",
+    "sector": "Consumer Defensive"
+  },
+  "SG": {
+    "industry": "Restaurants",
+    "profile_name": "Sweetgreen, Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "SGMT": {
+    "industry": "Biotechnology",
+    "profile_name": "Sagimet Biosciences Inc.",
+    "sector": "Healthcare"
+  },
+  "SGP": {
+    "industry": "Biotechnology",
+    "profile_name": "SpyGlass Pharma, Inc.",
+    "sector": "Healthcare"
+  },
+  "SHAZ": {
+    "industry": "Information Technology Services",
+    "profile_name": "SharonAI Holdings Inc.",
+    "sector": "Technology"
+  },
+  "SI": {
+    "industry": null,
+    "profile_name": "Shoulder Innovations, Inc.",
+    "sector": null
+  },
+  "SIND": {
+    "industry": "Other Precious Metals & Mining",
+    "profile_name": "Sinda Ltd.",
+    "sector": "Basic Materials"
+  },
+  "SION": {
+    "industry": "Biotechnology",
+    "profile_name": "Sionna Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "SKHY": {
+    "industry": "Semiconductors",
+    "profile_name": "SK hynix Inc.",
+    "sector": "Technology"
+  },
+  "SKWD": {
+    "industry": "Insurance - Property & Casualty",
+    "profile_name": "Skyward Specialty Insurance Group, Inc.",
+    "sector": "Financial Services"
+  },
+  "SLDE": {
+    "industry": "Insurance - Property & Casualty",
+    "profile_name": "Slide Insurance Holdings, Inc.",
+    "sector": "Financial Services"
+  },
+  "SLRN": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "SMA": {
+    "industry": "REIT - Industrial",
+    "profile_name": "SmartStop Self Storage REIT, Inc.",
+    "sector": "Real Estate"
+  },
+  "SPCX": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "Space Exploration Technologies Corp.",
+    "sector": "Industrials"
+  },
+  "SPTX": {
+    "industry": "Biotechnology",
+    "profile_name": "Seaport Therapeutics, Inc.",
+    "sector": "Healthcare"
+  },
+  "SRBK": {
+    "industry": "Banks - Regional",
+    "profile_name": "SR Bancorp, Inc.",
+    "sector": "Financial Services"
+  },
+  "SRFM": {
+    "industry": "Airlines",
+    "profile_name": "Surf Air Mobility Inc.",
+    "sector": "Industrials"
+  },
+  "SSMR": {
+    "industry": "Other Industrial Metals & Mining",
+    "profile_name": "Sunshine Silver Mining & Refining Company",
+    "sector": "Basic Materials"
+  },
+  "STDN": {
+    "industry": "Specialty Chemicals",
+    "profile_name": "Standard Nuclear, Inc.",
+    "sector": "Basic Materials"
+  },
+  "STUB": {
+    "industry": "Internet Content & Information",
+    "profile_name": "StubHub Holdings, Inc.",
+    "sector": "Communication Services"
+  },
+  "SUJA": {
+    "industry": "Beverages - Non-Alcoholic",
+    "profile_name": "Suja Life, Inc.",
+    "sector": "Consumer Defensive"
+  },
+  "SVCO": {
+    "industry": "Software - Application",
+    "profile_name": "Silvaco Group, Inc.",
+    "sector": "Technology"
+  },
+  "SVV": {
+    "industry": "Specialty Retail",
+    "profile_name": "Savers Value Village, Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "TBBB": {
+    "industry": "Discount Stores",
+    "profile_name": "BBB Foods Inc.",
+    "sector": "Consumer Defensive"
+  },
+  "TBN": {
+    "industry": "Oil & Gas E&P",
+    "profile_name": "Tamboran Resources Corporation",
+    "sector": "Energy"
+  },
+  "TCBX": {
+    "industry": "Banks - Regional",
+    "profile_name": "Third Coast Bancshares, Inc.",
+    "sector": "Financial Services"
+  },
+  "TEM": {
+    "industry": "Health Information Services",
+    "profile_name": "Tempus AI, Inc.",
+    "sector": "Healthcare"
+  },
+  "THRD": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "TPG": {
+    "industry": "Asset Management",
+    "profile_name": "TPG Inc.",
+    "sector": "Financial Services"
+  },
+  "TRXB": {
+    "industry": "Biotechnology",
+    "profile_name": "TRex Bio, Inc.",
+    "sector": "Healthcare"
+  },
+  "TSBX": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "TTAM": {
+    "industry": "Building Materials",
+    "profile_name": "Titan America SA",
+    "sector": "Basic Materials"
+  },
+  "TTAN": {
+    "industry": "Software - Application",
+    "profile_name": "ServiceTitan, Inc.",
+    "sector": "Technology"
+  },
+  "TWFG": {
+    "industry": "Insurance Brokers",
+    "profile_name": "TWFG, Inc.",
+    "sector": "Financial Services"
+  },
+  "TXO": {
+    "industry": "Oil & Gas E&P",
+    "profile_name": "TXO Partners, L.P.",
+    "sector": "Energy"
+  },
+  "ULS": {
+    "industry": "Specialty Business Services",
+    "profile_name": "UL Solutions Inc.",
+    "sector": "Industrials"
+  },
+  "UPB": {
+    "industry": "Biotechnology",
+    "profile_name": "Upstream Bio, Inc.",
+    "sector": "Healthcare"
+  },
+  "USER": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "VAXX": {
+    "industry": "Biotechnology",
+    "profile_name": "Vaxxinity, Inc.",
+    "sector": "Healthcare"
+  },
+  "VG": {
+    "industry": "Oil & Gas Midstream",
+    "profile_name": "Venture Global, Inc.",
+    "sector": "Energy"
+  },
+  "VIA": {
+    "industry": "Software - Application",
+    "profile_name": "Via Transportation, Inc.",
+    "sector": "Technology"
+  },
+  "VIGL": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "VIK": {
+    "industry": "Travel Services",
+    "profile_name": "Viking Holdings Ltd",
+    "sector": "Consumer Cyclical"
+  },
+  "VOGX": {
+    "industry": "Biotechnology",
+    "profile_name": "Vogenx, Inc.",
+    "sector": "Healthcare"
+  },
+  "VOYG": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "Voyager Technologies, Inc.",
+    "sector": "Industrials"
+  },
+  "VTMX": {
+    "industry": null,
+    "profile_name": "Corporaci\u00f3n Inmobiliaria Vesta, S.A.B. de C.V.",
+    "sector": null
+  },
+  "WAY": {
+    "industry": "Health Information Services",
+    "profile_name": "Waystar Holding Corp.",
+    "sector": "Healthcare"
+  },
+  "WBI": {
+    "industry": "Oil & Gas Equipment & Services",
+    "profile_name": "WaterBridge Infrastructure LLC",
+    "sector": "Energy"
+  },
+  "WBTN": {
+    "industry": "Internet Content & Information",
+    "profile_name": "WEBTOON Entertainment Inc.",
+    "sector": "Communication Services"
+  },
+  "WEAV": {
+    "industry": "Health Information Services",
+    "profile_name": "Weave Communications Inc",
+    "sector": "Healthcare"
+  },
+  "WHK": {
+    "industry": "Oil & Gas Midstream",
+    "profile_name": "WhiteHawk Minerals Corp.",
+    "sector": "Energy"
+  },
+  "WLTH": {
+    "industry": "Software - Application",
+    "profile_name": "Wealthfront Corporation",
+    "sector": "Technology"
+  },
+  "WRD": {
+    "industry": "Software - Application",
+    "profile_name": "WeRide Inc.",
+    "sector": "Technology"
+  },
+  "WYFI": {
+    "industry": "Information Technology Services",
+    "profile_name": "WhiteFiber, Inc.",
+    "sector": "Technology"
+  },
+  "XE": {
+    "industry": "Specialty Industrial Machinery",
+    "profile_name": "X-Energy, Inc.",
+    "sector": "Industrials"
+  },
+  "XZO": {
+    "industry": "Insurance - Diversified",
+    "profile_name": "Exzeo Group, Inc.",
+    "sector": "Financial Services"
+  },
+  "YSS": {
+    "industry": "Aerospace & Defense",
+    "profile_name": "York Space Systems, Inc.",
+    "sector": "Industrials"
+  },
+  "YSWY": {
+    "industry": "Grocery Stores",
+    "profile_name": "Yesway, Inc.",
+    "sector": "Consumer Defensive"
+  },
+  "ZBIO": {
+    "industry": "Biotechnology",
+    "profile_name": "Zenas BioPharma, Inc.",
+    "sector": "Healthcare"
+  },
+  "ZK": {
+    "industry": null,
+    "profile_name": null,
+    "sector": null
+  },
+  "ZKH": {
+    "industry": "Internet Retail",
+    "profile_name": "ZKH Group Limited",
+    "sector": "Consumer Cyclical"
+  }
+}
