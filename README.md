@@ -25,6 +25,10 @@ Each source supplies something the others can't:
 - **Yahoo Finance** (no key): daily bars for every IPO, and intraday bars for IPOs
   under ~730 days old (1m under ~28 days, 5m under ~58 days, 60m otherwise).
   Horizons finer than the available bars are left empty, never approximated.
+- **Alpaca** (optional, **free key**): 1-minute bars from the consolidated (SIP) feed
+  back to 2016, for every IPO's first two trading days. When `ALPACA_API_KEY` and
+  `ALPACA_API_SECRET_KEY` are set it is the first choice for intraday bars, and a run
+  upgrades any stored coarser bars to 1-minute without refetching daily prices.
 - **Alpha Vantage** (optional, **premium key required**): 5m bars for older IPOs, so
   they also get `pop_1h` and `pop_5h`. Historical intraday (`month=`) is a premium
   endpoint; free keys are refused. Without one, those horizons stay empty.
