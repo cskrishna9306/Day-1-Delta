@@ -37,6 +37,16 @@ class Config(BaseSettings):
         validation_alias="ALPHAVANTAGE_URL",
     )
 
+    # Optional free keys for 1-minute SIP history back to 2016, the finest source
+    # for every IPO's first trading days (https://alpaca.markets).
+    alpaca_key: str = Field(default="", validation_alias="ALPACA_API_KEY", repr=False)
+    alpaca_secret: str = Field(
+        default="", validation_alias="ALPACA_API_SECRET_KEY", repr=False
+    )
+    alpaca_url: str = Field(
+        default="https://data.alpaca.markets/v2", validation_alias="ALPACA_URL"
+    )
+
     # Skip micro-caps by default; their thin books distort the pop statistics.
     min_deal_size: float = Field(
         default=50_000_000, ge=0, validation_alias="MIN_DEAL_SIZE"
