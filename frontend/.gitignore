@@ -1,2 +1,4 @@
 node_modules/
 dist/
+# The repo root ignores Python build dirs named lib/; this one is source code.
+!src/lib/
