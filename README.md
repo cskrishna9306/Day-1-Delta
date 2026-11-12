@@ -35,6 +35,13 @@ intraday bar disagrees with the daily open by over 2% (Yahoo sometimes omits the
 opening bar), the hourly pops are left empty and `intraday_open_mismatch` is set.
 Statistics exclude tickers flagged `ticker_reuse_suspect`.
 
+Each IPO also gets a `sector` and `industry` from its Yahoo Finance company profile
+(GICS-like names such as Technology or Healthcare). A profile only counts when its
+company name matches the IPO's, so a ticker later reused by another company doesn't
+lend it its sector; unmatched IPOs have a null sector. `sector_stats` in
+`pops.json` holds the same count, mean, median and P95 per sector, with null-sector
+IPOs under "Unknown".
+
 ## Run
 
 Requires Python 3.14 and [uv](https://docs.astral.sh/uv/).

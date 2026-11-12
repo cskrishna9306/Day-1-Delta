@@ -20,7 +20,7 @@ any request outside the site's origin, and fonts are bundled.
 
 | Source | Used for |
 | --- | --- |
-| `../data/pops.json` | every pop figure, the flags, and the stats (mean, median, P95) |
+| `../data/pops.json` | every pop figure, the flags, sectors, and the stats (mean, median, P95), overall and per sector |
 | `../data/daily/{SYM}.csv` | the 1-week line (rows before `first_trade_date` are dropped) |
 | `../data/intraday/{SYM}.csv` | the 1 hr, 5 hr and 1 day lines |
 
