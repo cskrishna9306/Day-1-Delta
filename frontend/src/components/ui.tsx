@@ -4,7 +4,8 @@ import { fmtPct } from "../lib/format";
 
 /** Signed percentage with a ▲/▼ glyph, so direction never relies on color alone. */
 export function Pct({ value, digits }: { value: number | null | undefined; digits?: number }) {
-  const ok = value != null && Number.isFinite(value);
+  // No arrow for exactly zero: it moved neither way.
+  const ok = value != null && Number.isFinite(value) && value !== 0;
   return (
     <>
       {ok && (

@@ -28,11 +28,13 @@ function search(pool: Ipo[], query: string) {
 }
 
 export function CompanyPicker({
-  pool, selected, horizon, onSelect,
+  pool, selected, horizon, sector, onSelect,
 }: {
   pool: Ipo[];
   selected: Ipo | null;
   horizon: Horizon;
+  /** the active sector filter, or null for all sectors */
+  sector: string | null;
   onSelect: (ticker: string) => void;
 }) {
   const [query, setQuery] = useState("");
@@ -50,7 +52,7 @@ export function CompanyPicker({
         <ComboboxInput
           id="picker-input"
           className="picker-input"
-          placeholder="Search by ticker or name"
+          placeholder={sector ? `Search ${pool.length} ${sector} companies` : `Search all ${pool.length} companies`}
           autoComplete="off"
           spellCheck={false}
           displayValue={(d: Ipo | null) => (d ? `${d.ticker}  ${d.name}` : "")}
@@ -65,7 +67,9 @@ export function CompanyPicker({
       </div>
       <ComboboxOptions anchor={{ to: "bottom start", gap: 6 }} className="picker-list" modal={false}>
         {results.length === 0 && (
-          <div className="picker-empty">No company matches. Try a ticker or part of the name.</div>
+          <div className="picker-empty">
+            {sector ? `No ${sector} company matches. Try another ticker or name, or switch the sector to All.` : "No company matches. Try a ticker or part of the name."}
+          </div>
         )}
         {results.map((d) => (
           <ComboboxOption key={d.ticker} value={d} className="picker-opt">
@@ -73,7 +77,7 @@ export function CompanyPicker({
             <span className="po-tk">{d.ticker}</span>
             <span className="po-nm">
               <span className="po-name">{d.name}</span>
-              <span className="po-date">{fmtDate(d.date)}</span>
+              <span className="po-date">{d.industry ?? d.sector}, listed {fmtDate(d.date)}</span>
             </span>
             <span className="po-val">
               <Pct value={atHorizon(d, horizon)?.pct} />

@@ -11,6 +11,8 @@ interface Props {
   list: Ipo[];
   sel: Ipo | null;
   horizon: Horizon;
+  /** what the gray lines are, e.g. "Technology IPOs" */
+  peers: string;
   animKey: string;
   onSelect: (ticker: string) => void;
 }
@@ -28,7 +30,7 @@ function xTicks(h: Horizon, xMax: number, W: number) {
   return out;
 }
 
-export function WindowChart({ list, sel, horizon: h, animKey, onSelect }: Props) {
+export function WindowChart({ list, sel, horizon: h, peers, animKey, onSelect }: Props) {
   const [hostRef, W] = useWidth<HTMLDivElement>();
   const svgRef = useRef<SVGSVGElement>(null);
   const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
@@ -64,8 +66,8 @@ export function WindowChart({ list, sel, horizon: h, animKey, onSelect }: Props)
 
   const titleText = h.kind === "daily" ? "First week vs offer" : h.id === "1d" ? "Day one vs offer" : `First ${h.label} vs offer`;
   const subText = h.kind === "daily"
-    ? "Opening price, then each daily close, against the offer price. Gray lines are the other IPOs; click one to switch."
-    : "Price after the first trade, against the offer price. Gray lines are the other IPOs; click one to switch.";
+    ? `Opening price, then each daily close, against the offer price. Gray lines are the other ${peers}; click one to switch.`
+    : `Price after the first trade, against the offer price. Gray lines are the other ${peers}; click one to switch.`;
 
   const header = (
     <div className="panel-head">
@@ -224,7 +226,7 @@ export function WindowChart({ list, sel, horizon: h, animKey, onSelect }: Props)
             <span className="lg-key lg-sel" />
             {sel!.ticker}, above / below offer
           </span>
-          {ghosts.length > 0 && <span className="lg-item"><span className="lg-key lg-ghost" />Other IPOs</span>}
+          {ghosts.length > 0 && <span className="lg-item"><span className="lg-key lg-ghost" />Other {peers}</span>}
           {h.kind === "intraday" && sel!.intra!.interval >= 60 && (
             <span className="lg-note">{sel!.ticker} only has hourly bars, so this line is coarse.</span>
           )}

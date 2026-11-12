@@ -9,11 +9,13 @@ import { Tooltip, useWidth, type TipRow } from "./ui";
 
 /** Change at the end of the window, one point per IPO, in listing-date order. */
 export function PopChart({
-  list, sel, horizon: h, onSelect,
+  list, sel, horizon: h, scope, onSelect,
 }: {
   list: Ipo[];
   sel: Ipo | null;
   horizon: Horizon;
+  /** singular noun for what's plotted, e.g. "Technology IPO" */
+  scope: string;
   onSelect: (ticker: string) => void;
 }) {
   const [hostRef, W] = useWidth<HTMLDivElement>();
@@ -27,7 +29,7 @@ export function PopChart({
 
   const title = h.id === "1d" ? "Day-one pop by listing date" : `Change after ${h.label} by listing date`;
   const sub =
-    `Price ${h.phrase} vs offer, for every tracked IPO.` +
+    `Price ${h.phrase} vs offer, for every ${scope}.` +
     (missing ? ` ${missing} without data for this window ${missing === 1 ? "isn't" : "aren't"} shown.` : "");
 
   let body = null;

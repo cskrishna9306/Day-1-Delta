@@ -22,6 +22,9 @@ export function Hero({ sel, horizon: h }: { sel: Ipo | null; horizon: Horizon })
         <p className="hero-name">
           {sel.name}, listed{sel.exchange ? ` on ${sel.exchange}` : ""} {fmtDate(sel.date)}
         </p>
+        <p className="hero-sector">
+          {sel.sector === "Unknown" ? "Sector unknown" : sel.industry ? `${sel.sector}, ${sel.industry}` : sel.sector}
+        </p>
       </div>
       <dl className="hero-facts">
         <div>
@@ -43,12 +46,12 @@ export function Hero({ sel, horizon: h }: { sel: Ipo | null; horizon: Horizon })
   );
 }
 
-/** The tracker's precomputed stats for the chosen window, across every tracked IPO. */
-export function Stats({ stat, horizon: h }: { stat: Stat | undefined; horizon: Horizon }) {
+/** The tracker's precomputed stats for the chosen window, overall or for one sector. */
+export function Stats({ stat, horizon: h, scope }: { stat: Stat | undefined; horizon: Horizon; scope: string }) {
   return (
     <section className="stats" aria-labelledby="stats-title">
       <h3 id="stats-title" className="stats-title">
-        {h.id === "1d" ? "Day-one close vs offer" : `Price ${h.label} after the first trade vs offer`}, all tracked IPOs
+        {h.id === "1d" ? "Day-one close vs offer" : `Price ${h.label} after the first trade vs offer`}, {scope}
       </h3>
       {stat && stat.count > 0 ? (
         <dl className="stats-row">
