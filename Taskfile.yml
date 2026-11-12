@@ -1,0 +1,39 @@
+version: "3"
+
+tasks:
+  default:
+    desc: List available commands
+    cmds:
+      - task --list
+
+  setup:
+    desc: Install application dependencies
+    cmds:
+      - uv sync --locked
+
+  fetch:
+    desc: Fetch IPOs and their prices (task fetch -- --symbols ARM,CRCL)
+    cmds:
+      - uv run python -m src.main {{.CLI_ARGS}}
+
+  test:
+    desc: Run the offline test suite
+    cmds:
+      - uv run python -m unittest discover -s tests -v
+
+  lint:
+    desc: Check Python code with Ruff
+    cmds:
+      - uvx ruff check src tests
+
+  format:
+    desc: Format Python code with Ruff
+    cmds:
+      - uvx ruff format src tests
+
+  check:
+    desc: Run lint, formatting checks, and tests
+    cmds:
+      - task: lint
+      - uvx ruff format --check src tests
+      - task: test
