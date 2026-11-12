@@ -32,6 +32,9 @@ INTRADAY_HORIZONS = {
 }
 SESSION_MINUTES = 390
 
+# Sector stats group IPOs without a matched company profile under this name.
+UNKNOWN_SECTOR = "Unknown"
+
 # Yahoo's hourly bars sometimes omit the bar holding the opening trade. The daily
 # open is the reliable first-trade price, so intraday data that disagrees with it
 # by more than this is not trusted for the hourly horizons.
@@ -62,11 +65,19 @@ class Pops:
         if pops.empty:
             raise ValueError("No fetched IPO prices found; run the fetch first.")
         pops = pops.sort_values("first_trade_date", ascending=False)
+        pops = self.with_sectors(pops)
+        trusted = pops[~pops["ticker_reuse_suspect"]]
 
         payload = {
             "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "horizons": HORIZONS,
-            "stats": self.stats(pops[~pops["ticker_reuse_suspect"]]),
+            "stats": self.stats(trusted),
+            "sector_stats": {
+                sector: self.stats(group)
+                for sector, group in trusted.groupby(
+                    trusted["sector"].fillna(UNKNOWN_SECTOR)
+                )
+            },
             "ipos": pops.astype(object).where(pops.notna(), None).to_dict("records"),
         }
         # Dates serialize as ISO strings; allow_nan=False guarantees strict JSON.
@@ -136,6 +147,27 @@ class Pops:
             if minutes <= limit <= elapsed.max():
                 row[horizon] = pct(intraday["close"][elapsed <= limit].iloc[-1], offer)
         return row
+
+    def with_sectors(self, pops: pd.DataFrame) -> pd.DataFrame:
+        """
+        Routine responsible for attaching each IPO's sector and industry.
+
+        Args:
+            pops (pd.DataFrame): Per-IPO pops.
+
+        Returns:
+            pd.DataFrame: The pops with sector and industry columns (null if unknown).
+        """
+        path = self.data_dir / "sectors.json"
+        sectors = json.loads(path.read_text()) if path.exists() else {}
+        if not sectors:
+            print("No sectors.json yet: run the fetch to look up sectors.")
+        pops = pops.copy()
+        pops["sector"] = pops["symbol"].map(lambda s: sectors.get(s, {}).get("sector"))
+        pops["industry"] = pops["symbol"].map(
+            lambda s: sectors.get(s, {}).get("industry")
+        )
+        return pops
 
     @staticmethod
     def stats(pops: pd.DataFrame) -> dict:
