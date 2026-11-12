@@ -1,342 +1,342 @@
-symbol,priced_date,offer_price,status,first_trade_date,day1_open,ticker_reuse_suspect,note
-LIAN,2021-11-01,16.0,no_daily_data,,,,
-BIRD,2021-11-03,15.0,daily_only,2021-11-03,21.42,False,Alpha Vantage quota: Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium endpoints
-CMTG,2021-11-03,18.65,daily_only,2021-11-03,16.14,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-EVO,2021-11-04,21.75,daily_only,2021-11-04,20.9,True,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-NRDS,2021-11-04,18.0,daily_only,2021-11-04,23.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ARHS,2021-11-04,13.0,daily_only,2021-11-04,12.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CDRE,2021-11-04,13.0,daily_only,2021-11-04,15.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-RGF,2021-11-05,12.0,no_daily_data,,,,
-IOBT,2021-11-05,14.0,no_daily_data,,,,
-CIAN,2021-11-05,16.0,no_daily_data,,,,
-HTZ,2021-11-09,29.0,daily_only,2021-11-10,26.26,True,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-TCBX,2021-11-09,25.0,daily_only,2021-11-09,26.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-RIVN,2021-11-10,78.0,daily_only,2021-11-10,106.75,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-EXFY,2021-11-10,27.0,daily_only,2021-11-10,39.75,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CINT,2021-11-10,15.0,daily_only,2021-11-10,17.55,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-VAXX,2021-11-11,13.0,daily_only,2021-11-11,16.9,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BLZE,2021-11-11,16.0,daily_only,2021-11-11,19.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-WEAV,2021-11-11,24.0,no_daily_data,,,,
-LVLU,2021-11-11,16.0,daily_only,2021-11-11,14.05,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-MYNA,2021-11-12,16.5,no_daily_data,,,,
-USER,2021-11-17,14.0,no_daily_data,,,,
-IREN,2021-11-17,28.0,daily_only,2021-11-17,28.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-SEV,2021-11-17,15.0,no_daily_data,,,,
-BRZE,2021-11-17,65.0,daily_only,2021-11-17,87.2,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-SG,2021-11-18,28.0,daily_only,2021-11-18,52.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-REFI,2021-12-08,16.0,daily_only,2021-12-08,16.4,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-NU,2021-12-09,9.0,daily_only,2021-12-09,11.25,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-HCP,2021-12-09,80.0,no_daily_data,,,,
-IOT,2021-12-15,23.0,daily_only,2021-12-15,24.9,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-VIGL,2022-01-07,14.0,no_daily_data,,,,
-CINC,2022-01-07,16.0,no_daily_data,,,,
-AMLX,2022-01-07,19.0,daily_only,2022-01-07,21.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-TPG,2022-01-13,29.5,daily_only,2022-01-13,33.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-NSTS,2022-01-19,10.0,no_daily_data,,,,
-CRDO,2022-01-27,10.0,daily_only,2022-01-27,12.1,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ACLX,2022-02-04,15.0,no_daily_data,,,,
-ANTX,2022-03-25,15.0,daily_only,2022-03-25,16.85,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-EE,2022-04-13,24.0,daily_only,2022-04-13,28.2,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-HLVX,2022-04-29,17.0,no_daily_data,,,,
-PEPG,2022-05-06,12.0,daily_only,2022-05-06,15.6,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BLCO,2022-05-06,18.0,daily_only,2022-05-06,18.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-PFHC,2022-05-13,18.0,no_daily_data,,,,
-BGXX,2022-05-17,8.0,no_daily_data,,,,
-IE,2022-06-28,11.75,daily_only,2022-06-28,11.75,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-HKD,2022-07-15,7.8,daily_only,2022-07-15,13.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ECBK,2022-07-28,10.0,daily_only,2022-07-28,13.86,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-THRD,2022-09-15,17.0,no_daily_data,,,,
-CRBG,2022-09-15,21.0,daily_only,2022-09-16,20.56,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-AMV,2022-09-27,27.5,no_daily_data,,,,
-PRME,2022-10-20,17.0,daily_only,2022-10-20,18.97,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-MBLY,2022-10-26,21.0,daily_only,2022-10-26,26.71,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ATAT,2022-11-11,11.0,daily_only,2022-11-11,15.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ACRV,2022-11-15,12.5,daily_only,2022-11-15,13.35,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-SKWD,2023-01-13,15.0,daily_only,2023-01-13,18.9,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-TXO,2023-01-27,20.0,daily_only,2023-01-27,22.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-GPCR,2023-02-03,15.0,daily_only,2023-02-03,25.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-HSAI,2023-02-09,19.0,daily_only,2023-02-09,23.75,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-NXT,2023-02-09,24.0,daily_only,2023-02-09,30.31,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ENLT,2023-02-10,18.0,daily_only,2023-02-10,17.9,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-MLYS,2023-02-10,16.0,daily_only,2023-02-10,21.1,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-AESI,2023-03-09,18.0,daily_only,2023-03-09,17.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-KVUE,2023-05-04,22.0,no_daily_data,,,,
-SLRN,2023-05-05,18.0,no_daily_data,,,,
-ATMU,2023-05-26,19.5,daily_only,2023-05-26,21.67,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CAVA,2023-06-15,22.0,daily_only,2023-06-15,42.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-FIHL,2023-06-29,14.0,no_daily_data,,,,
-KGS,2023-06-29,16.0,daily_only,2023-06-29,15.56,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-SVV,2023-06-29,18.0,daily_only,2023-06-29,24.77,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-VTMX,2023-06-30,31.0,daily_only,2023-06-30,32.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-APGE,2023-07-14,17.0,no_daily_data,,,,
-SGMT,2023-07-14,16.0,daily_only,2023-07-14,15.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ODD,2023-07-19,35.0,daily_only,2023-07-19,49.1,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-TSBX,2023-07-21,12.0,no_daily_data,,,,
-SRFM,2023-07-27,20.0,daily_only,2023-07-27,5.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BVFL,2023-08-01,10.0,daily_only,2023-08-01,10.5,True,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ARM,2023-09-14,51.0,daily_only,2023-09-14,56.1,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-NMRA,2023-09-15,17.0,daily_only,2023-09-15,16.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-RYZB,2023-09-15,18.0,no_daily_data,,,,
-CART,2023-09-19,30.0,daily_only,2023-09-19,42.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-KVYO,2023-09-20,30.0,daily_only,2023-09-20,36.75,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-SRBK,2023-09-20,10.0,daily_only,2023-09-20,10.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ANL,2023-09-29,23.0,daily_only,2023-09-29,18.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BIRK,2023-10-11,46.0,daily_only,2023-10-11,41.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ABVX,2023-10-20,11.6,daily_only,2023-10-20,11.6,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-AIRE,2023-10-23,23.01,daily_only,2023-10-23,23.01,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-MNR,2023-10-25,19.0,daily_only,2023-10-25,19.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-LXEO,2023-11-03,11.0,daily_only,2023-11-03,9.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-HG,2023-11-10,15.0,daily_only,2023-11-10,15.25,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CRGX,2023-11-10,15.0,no_daily_data,,,,
-ZKH,2023-12-15,15.5,daily_only,2023-12-15,15.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-NBBK,2023-12-28,10.0,daily_only,2023-12-28,14.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-SDHC,2024-01-11,21.0,daily_only,2024-01-11,23.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-KSPI,2024-01-19,92.0,daily_only,2024-01-19,92.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CGON,2024-01-25,19.0,daily_only,2024-01-25,29.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-AVBP,2024-01-26,18.0,daily_only,2024-01-26,24.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BTSG,2024-01-26,13.0,daily_only,2024-01-26,12.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-FBLG,2024-01-31,30.0,daily_only,2024-01-31,30.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-AS,2024-02-01,13.0,daily_only,2024-02-01,13.4,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-GUTS,2024-02-02,15.0,daily_only,2024-02-02,13.75,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ANRO,2024-02-02,16.0,daily_only,2024-02-02,22.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-AHR,2024-02-07,12.0,daily_only,2024-02-07,12.85,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-KYTX,2024-02-08,22.0,daily_only,2024-02-09,30.15,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-MGX,2024-02-09,15.0,daily_only,2024-02-09,10.25,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-TBBB,2024-02-09,17.5,daily_only,2024-02-09,19.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-HLXB,2024-02-09,10.0,no_daily_data,,,,
-ALAB,2024-03-20,36.0,daily_only,2024-03-20,52.56,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-RDDT,2024-03-21,34.0,daily_only,2024-03-21,47.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-AUNA,2024-03-22,12.0,daily_only,2024-03-22,9.51,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BOLD,2024-03-28,16.0,daily_only,2024-03-28,14.25,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CTNM,2024-04-05,16.0,daily_only,2024-04-05,14.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-PACS,2024-04-11,21.0,daily_only,2024-04-11,23.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ULS,2024-04-12,28.0,daily_only,2024-04-12,34.23,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-IBTA,2024-04-18,88.0,daily_only,2024-04-19,103.25,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CTRI,2024-04-18,21.0,daily_only,2024-04-19,23.59,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-MRX,2024-04-25,19.0,daily_only,2024-04-25,19.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-LOAR,2024-04-25,28.0,daily_only,2024-04-25,45.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-RBRK,2024-04-25,32.0,daily_only,2024-04-25,38.6,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-VIK,2024-05-01,24.0,daily_only,2024-05-01,26.15,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-PAL,2024-05-09,15.0,daily_only,2024-05-09,15.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-SVCO,2024-05-09,19.0,daily_only,2024-05-09,21.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ZK,2024-05-10,21.0,no_daily_data,,,,
-HDL,2024-05-17,19.56,daily_only,2024-05-17,27.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BOW,2024-05-23,17.0,daily_only,2024-05-23,23.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-GAUZ,2024-06-06,17.0,daily_only,2024-06-06,16.7,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-LIF,2024-06-06,27.0,daily_only,2024-06-06,26.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-WAY,2024-06-07,21.5,daily_only,2024-06-07,21.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-RAPP,2024-06-07,17.0,daily_only,2024-06-07,18.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-PCSC,2024-06-12,10.0,no_daily_data,,,,
-TEM,2024-06-14,37.0,daily_only,2024-06-14,40.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-WBTN,2024-06-27,21.0,daily_only,2024-06-27,21.3,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-TBN,2024-06-27,24.0,daily_only,2024-06-27,22.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ALMS,2024-06-28,16.0,daily_only,2024-06-28,13.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-LB,2024-06-28,17.0,daily_only,2024-06-28,19.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-TWFG,2024-07-18,17.0,daily_only,2024-07-18,22.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ARDT,2024-07-18,16.0,daily_only,2024-07-18,15.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ARTV,2024-07-19,12.0,daily_only,2024-07-19,16.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-OS,2024-07-24,20.0,no_daily_data,,,,
-LINE,2024-07-25,78.0,daily_only,2024-07-25,82.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CON,2024-07-25,23.5,daily_only,2024-07-25,22.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-FDSB,2024-08-01,10.0,daily_only,2024-08-01,10.75,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-EQVU,2024-08-07,10.0,no_daily_data,,,,
-CEP,2024-08-13,10.0,no_daily_data,,,,
-MBX,2024-09-13,16.0,daily_only,2024-09-13,23.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BCAX,2024-09-13,18.0,daily_only,2024-09-13,26.25,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ZBIO,2024-09-13,17.0,daily_only,2024-09-13,18.35,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BKV,2024-09-26,18.0,daily_only,2024-09-26,18.55,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-BIOA,2024-09-26,18.0,daily_only,2024-09-26,22.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-GRDN,2024-09-26,14.0,daily_only,2024-09-26,14.46,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-FVR,2024-10-02,19.0,daily_only,2024-10-02,18.25,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-SARO,2024-10-02,24.0,daily_only,2024-10-02,31.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-FLX,2024-10-04,16.5,daily_only,2024-10-04,16.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-KLC,2024-10-09,24.0,daily_only,2024-10-09,27.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CBLL,2024-10-11,17.0,daily_only,2024-10-11,23.26,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-UPB,2024-10-11,17.0,daily_only,2024-10-11,21.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-CAMP,2024-10-11,11.0,daily_only,2024-10-11,11.16,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-FBLA,2024-10-23,10.0,daily_only,2024-10-23,12.25,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-INGM,2024-10-24,22.0,daily_only,2024-10-24,25.28,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-WRD,2024-10-25,15.5,daily_only,2024-10-25,15.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-SEPN,2024-10-25,18.0,daily_only,2024-10-25,23.5,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-ACOG,2024-11-12,5.75,daily_only,2024-11-12,7.0,False,Alpha Vantage quota: Alpha Vantage quota already exhausted this run.
-PONY,2024-11-27,13.0,cached,,,,
-TTAN,2024-12-12,71.0,cached,,,,
-AVR,2024-12-13,6.0,cached,,,,
-CEPO,2025-01-07,10.0,cached,,,,
-FLOC,2025-01-16,24.0,cached,,,,
-VG,2025-01-24,25.0,cached,,,,
-AAPG,2025-01-24,17.25,cached,,,,
-SFD,2025-01-28,20.0,cached,,,,
-BBNX,2025-01-30,17.0,cached,,,,
-MAZE,2025-01-31,16.0,cached,,,,
-MTSR,2025-01-31,18.0,no_daily_data,,,,
-INR,2025-01-31,20.0,cached,,,,
-SION,2025-02-07,18.0,cached,,,,
-TTAM,2025-02-07,16.0,cached,,,,
-SAIL,2025-02-13,23.0,cached,,,,
-KRMN,2025-02-13,22.0,cached,,,,
-AARD,2025-02-13,16.0,cached,,,,
-NPB,2025-02-14,14.5,cached,,,,
-KMTS,2025-03-06,17.0,cached,,,,
-CRWV,2025-03-28,40.0,cached,,,,
-NMAX,2025-03-31,10.0,cached,,,,
-SMA,2025-04-02,30.0,cached,,,,
-CHA,2025-04-17,28.0,cached,,,,
-CEPT,2025-05-02,10.0,no_daily_data,,,,
-AII,2025-05-08,16.0,cached,,,,
-AHL,2025-05-08,30.0,no_daily_data,,,,
-ETOR,2025-05-14,52.0,cached,,,,
-HNGE,2025-05-22,32.0,cached,,,,
-MNTN,2025-05-22,16.0,cached,,,,
-CRCL,2025-06-05,31.0,cached,,,,
-OMDA,2025-06-06,19.0,cached,,,,
-ASIC,2025-06-11,17.0,cached,,,,
-VOYG,2025-06-11,31.0,cached,,,,
-CHYM,2025-06-12,27.0,cached,,,,
-AIRO,2025-06-13,10.0,cached,,,,
-CAI,2025-06-18,21.0,cached,,,,
-SLDE,2025-06-18,17.0,cached,,,,
-CAEP,2025-06-26,10.0,no_daily_data,,,,
-JCAP,2025-06-26,15.0,cached,,,,
-AUGO,2025-07-16,24.25,cached,,,,
-NIQ,2025-07-23,21.0,cached,,,,
-CARL,2025-07-23,15.0,cached,,,,
-ARX,2025-07-24,21.0,cached,,,,
-MH,2025-07-24,17.0,cached,,,,
-AMBQ,2025-07-30,24.0,cached,,,,
-SI,2025-07-31,15.0,cached,,,,
-FIG,2025-07-31,33.0,cached,,,,
-FLY,2025-08-07,45.0,cached,,,,
-WYFI,2025-08-07,17.0,cached,,,,
-HTFL,2025-08-08,19.0,cached,,,,
-BLSH,2025-08-13,37.0,cached,,,,
-MIAX,2025-08-14,23.0,cached,,,,
-CEPF,2025-08-21,10.0,cached,,,,
-KLAR,2025-09-10,40.0,cached,,,,
-LBRX,2025-09-11,15.0,cached,,,,
-FIGR,2025-09-11,25.0,cached,,,,
-LGN,2025-09-12,28.0,cached,,,,
-GEMI,2025-09-12,28.0,cached,,,,
-BRCB,2025-09-12,20.0,cached,,,,
-VIA,2025-09-12,46.0,cached,,,,
-WBI,2025-09-17,20.0,cached,,,,
-STUB,2025-09-17,23.5,cached,,,,
-NTSK,2025-09-18,19.0,cached,,,,
-PTRN,2025-09-19,14.0,cached,,,,
-NP,2025-10-01,20.0,cached,,,,
-FRMI,2025-10-01,21.0,cached,,,,
-CBK,2025-10-02,24.0,cached,,,,
-ALH,2025-10-09,22.0,cached,,,,
-PXED,2025-10-09,32.0,cached,,,,
-MPLT,2025-10-27,17.0,cached,,,,
-NAVN,2025-10-30,25.0,cached,,,,
-BETA,2025-11-04,34.0,cached,,,,
-CEPV,2025-11-04,10.0,cached,,,,
-XZO,2025-11-05,21.0,cached,,,,
-EVMN,2025-11-06,16.0,cached,,,,
-AERO,2025-11-06,19.0,cached,,,,
-BLLN,2025-11-06,60.0,cached,,,,
-GLOO,2025-11-19,8.0,cached,,,,
-CBC,2025-11-20,21.0,cached,,,,
-HYNE,2025-12-04,10.0,cached,,,,
-CDNL,2025-12-10,21.0,cached,,,,
-LMRI,2025-12-11,18.5,cached,,,,
-WLTH,2025-12-12,14.0,cached,,,,
-ANDG,2025-12-17,16.0,cached,,,,
-MDLN,2025-12-17,29.0,cached,,,,
-AKTS,2026-01-09,18.0,cached,,,,
-BTGO,2026-01-22,18.0,cached,,,,
-EQPT,2026-01-23,24.5,cached,,,,
-PPHC,2026-01-28,12.25,cached,,,,
-YSS,2026-01-29,34.0,cached,,,,
-LIFE,2026-01-29,19.0,cached,,,,
-PICS,2026-01-29,19.0,cached,,,,
-MANE,2026-02-04,17.0,cached,,,,
-EIKN,2026-02-05,18.0,cached,,,,
-CEPS,2026-02-05,10.0,cached,,,,
-BOBS,2026-02-05,17.0,cached,,,,
-FPS,2026-02-05,27.0,cached,,,,
-AGMB,2026-02-06,16.0,cached,,,,
-OFRM,2026-02-06,18.0,cached,,,,
-SGP,2026-02-06,16.0,cached,,,,
-AGBK,2026-02-11,12.0,cached,,,,
-MWH,2026-02-11,25.0,cached,,,,
-APC,2026-02-12,18.0,cached,,,,
-SHAZ,2026-02-18,30.0,cached,,,,
-GENB,2026-02-27,16.0,cached,,,,
-MMED,2026-03-06,20.0,cached,,,,
-PAYP,2026-03-12,16.0,cached,,,,
-GMTL,2026-03-20,13.5,cached,,,,
-JAN,2026-03-20,20.0,cached,,,,
-HMH,2026-04-01,20.0,cached,,,,
-MAIR,2026-04-16,27.0,cached,,,,
-ARXS,2026-04-16,28.0,cached,,,,
-AVEX,2026-04-17,20.0,cached,,,,
-KLRA,2026-04-17,16.0,cached,,,,
-ALMR,2026-04-17,17.0,cached,,,,
-YSWY,2026-04-22,20.0,cached,,,,
-NHP,2026-04-22,12.0,cached,,,,
-ELMT,2026-04-23,14.0,cached,,,,
-XE,2026-04-24,23.0,cached,,,,
-PS,2026-04-29,50.0,cached,,,,
-AVLN,2026-04-30,18.0,cached,,,,
-SBMT,2026-04-30,11.5,cached,,,,
-COAG,2026-05-01,18.0,cached,,,,
-SPTX,2026-05-01,18.0,cached,,,,
-REA,2026-05-06,19.0,cached,,,,
-SUJA,2026-05-07,21.0,cached,,,,
-HAWK,2026-05-07,26.0,cached,,,,
-ODTX,2026-05-08,18.0,cached,,,,
-MOBI,2026-05-08,15.0,cached,,,,
-GMRS,2026-05-13,15.0,cached,,,,
-FRVO,2026-05-13,27.0,cached,,,,
-CBRS,2026-05-14,185.0,cached,,,,
-EROK,2026-05-14,18.5,cached,,,,
-BXDC,2026-05-14,20.0,cached,,,,
-LCLN,2026-05-20,20.0,cached,,,,
-RACC,2026-05-20,10.0,cached,,,,
-AADX,2026-06-03,20.0,cached,,,,
-INIO,2026-06-04,27.0,cached,,,,
-QNT,2026-06-04,60.0,cached,,,,
-SSMR,2026-06-04,13.5,cached,,,,
-LFTO,2026-06-04,23.0,cached,,,,
-WHK,2026-06-09,26.0,cached,,,,
-PBLS,2026-06-10,20.0,cached,,,,
-EROC,2026-06-10,21.5,cached,,,,
-FRBT,2026-06-11,18.0,cached,,,,
-SPCX,2026-06-12,135.0,cached,,,,
-CAES,2026-06-17,10.0,cached,,,,
-KARD,2026-06-18,16.0,cached,,,,
-FCBM,2026-06-18,12.5,cached,,,,
-DSC,2026-06-25,17.0,cached,,,,
-DPC,2026-06-25,33.0,cached,,,,
-SIND,2026-06-26,12.0,cached,,,,
-BSP,2026-07-01,29.0,cached,,,,
-ITG,2026-07-01,16.0,cached,,,,
-LIME,2026-07-01,25.0,cached,,,,
-SKHY,2026-07-10,149.0,daily_only,2026-07-10,170.0,False,yahoo 60m returned no bars.
-RACD,2026-07-13,10.0,daily_only,2026-07-13,10.35,False,yahoo 60m returned no bars.
-STDN,2026-07-16,15.0,cached,,,,
-CSQR,2026-07-16,21.0,cached,,,,
-SCTX,2026-07-24,15.0,cached,,,,
-REF,2026-07-30,15.0,cached,,,,
-JMKE,2026-07-30,23.0,cached,,,,
-APMD,2026-07-31,16.0,cached,,,,
-ATTO,2026-08-05,17.0,cached,,,,
-BRVE,2026-08-06,18.0,cached,,,,
-LTGO,2026-08-07,18.0,cached,,,,
-BLSM,2026-08-07,16.0,cached,,,,
-FOIL,2026-08-12,22.0,cached,,,,
-VOGX,2026-08-12,13.0,cached,,,,
-LYNX,2026-08-19,17.5,cached,,,,
-OIG,2026-09-18,12.0,cached,,,,
-ETRA,2026-09-18,15.0,cached,,,,
-ADRX,2026-09-25,17.0,cached,,,,
-ACCV,2026-09-30,18.0,cached,,,,
-TRXB,2026-10-09,14.0,cached,,,,
-IAM,2026-10-15,16.0,cached,,,,
-CTY,2026-10-16,18.0,cached,,,,
-LYCA,2026-10-23,18.0,cached,,,,
-BBTX,2026-10-30,16.0,cached,,,,
-ASPE,2026-10-30,15.0,cached,,,,
-NARA,2026-11-02,10.0,cached,,,,
+symbol,priced_date,offer_price,status,first_trade_date,intraday_source
+LIAN,2021-11-01,16.0,no_daily_data,,
+BIRD,2021-11-03,15.0,ok,2021-11-03,alpaca 1m
+CMTG,2021-11-03,18.65,ok,2021-11-03,alpaca 1m
+EVO,2021-11-04,21.75,ok,2021-11-04,alpaca 1m
+NRDS,2021-11-04,18.0,ok,2021-11-04,alpaca 1m
+ARHS,2021-11-04,13.0,ok,2021-11-04,alpaca 1m
+CDRE,2021-11-04,13.0,ok,2021-11-04,alpaca 1m
+RGF,2021-11-05,12.0,no_daily_data,,
+IOBT,2021-11-05,14.0,no_daily_data,,
+CIAN,2021-11-05,16.0,no_daily_data,,
+HTZ,2021-11-09,29.0,ok,2021-11-10,alpaca 1m
+TCBX,2021-11-09,25.0,ok,2021-11-09,alpaca 1m
+RIVN,2021-11-10,78.0,ok,2021-11-10,alpaca 1m
+EXFY,2021-11-10,27.0,ok,2021-11-10,alpaca 1m
+CINT,2021-11-10,15.0,ok,2021-11-10,alpaca 1m
+VAXX,2021-11-11,13.0,ok,2021-11-11,alpaca 1m
+BLZE,2021-11-11,16.0,ok,2021-11-11,alpaca 1m
+WEAV,2021-11-11,24.0,no_daily_data,,
+LVLU,2021-11-11,16.0,ok,2021-11-11,alpaca 1m
+MYNA,2021-11-12,16.5,no_daily_data,,
+USER,2021-11-17,14.0,no_daily_data,,
+IREN,2021-11-17,28.0,ok,2021-11-17,alpaca 1m
+SEV,2021-11-17,15.0,no_daily_data,,
+BRZE,2021-11-17,65.0,ok,2021-11-17,alpaca 1m
+SG,2021-11-18,28.0,ok,2021-11-18,alpaca 1m
+REFI,2021-12-08,16.0,ok,2021-12-08,alpaca 1m
+NU,2021-12-09,9.0,ok,2021-12-09,alpaca 1m
+HCP,2021-12-09,80.0,no_daily_data,,
+IOT,2021-12-15,23.0,ok,2021-12-15,alpaca 1m
+VIGL,2022-01-07,14.0,no_daily_data,,
+CINC,2022-01-07,16.0,no_daily_data,,
+AMLX,2022-01-07,19.0,ok,2022-01-07,alpaca 1m
+TPG,2022-01-13,29.5,ok,2022-01-13,alpaca 1m
+NSTS,2022-01-19,10.0,no_daily_data,,
+CRDO,2022-01-27,10.0,ok,2022-01-27,alpaca 1m
+ACLX,2022-02-04,15.0,no_daily_data,,
+ANTX,2022-03-25,15.0,ok,2022-03-25,alpaca 1m
+EE,2022-04-13,24.0,ok,2022-04-13,alpaca 1m
+HLVX,2022-04-29,17.0,no_daily_data,,
+PEPG,2022-05-06,12.0,ok,2022-05-06,alpaca 1m
+BLCO,2022-05-06,18.0,ok,2022-05-06,alpaca 1m
+PFHC,2022-05-13,18.0,no_daily_data,,
+BGXX,2022-05-17,8.0,no_daily_data,,
+IE,2022-06-28,11.75,ok,2022-06-28,alpaca 1m
+HKD,2022-07-15,7.8,ok,2022-07-15,alpaca 1m
+ECBK,2022-07-28,10.0,ok,2022-07-28,alpaca 1m
+THRD,2022-09-15,17.0,no_daily_data,,
+CRBG,2022-09-15,21.0,ok,2022-09-16,alpaca 1m
+AMV,2022-09-27,27.5,no_daily_data,,
+PRME,2022-10-20,17.0,ok,2022-10-20,alpaca 1m
+MBLY,2022-10-26,21.0,ok,2022-10-26,alpaca 1m
+ATAT,2022-11-11,11.0,ok,2022-11-11,alpaca 1m
+ACRV,2022-11-15,12.5,ok,2022-11-15,alpaca 1m
+SKWD,2023-01-13,15.0,ok,2023-01-13,alpaca 1m
+TXO,2023-01-27,20.0,ok,2023-01-27,alpaca 1m
+GPCR,2023-02-03,15.0,ok,2023-02-03,alpaca 1m
+HSAI,2023-02-09,19.0,ok,2023-02-09,alpaca 1m
+NXT,2023-02-09,24.0,ok,2023-02-09,alpaca 1m
+ENLT,2023-02-10,18.0,ok,2023-02-10,alpaca 1m
+MLYS,2023-02-10,16.0,ok,2023-02-10,alpaca 1m
+AESI,2023-03-09,18.0,ok,2023-03-09,alpaca 1m
+KVUE,2023-05-04,22.0,no_daily_data,,
+SLRN,2023-05-05,18.0,no_daily_data,,
+ATMU,2023-05-26,19.5,ok,2023-05-26,alpaca 1m
+CAVA,2023-06-15,22.0,ok,2023-06-15,alpaca 1m
+FIHL,2023-06-29,14.0,no_daily_data,,
+KGS,2023-06-29,16.0,ok,2023-06-29,alpaca 1m
+SVV,2023-06-29,18.0,ok,2023-06-29,alpaca 1m
+VTMX,2023-06-30,31.0,ok,2023-06-30,alpaca 1m
+APGE,2023-07-14,17.0,no_daily_data,,
+SGMT,2023-07-14,16.0,ok,2023-07-14,alpaca 1m
+ODD,2023-07-19,35.0,ok,2023-07-19,alpaca 1m
+TSBX,2023-07-21,12.0,no_daily_data,,
+SRFM,2023-07-27,20.0,ok,2023-07-27,alpaca 1m
+BVFL,2023-08-01,10.0,ok,2023-08-01,alpaca 1m
+ARM,2023-09-14,51.0,cached,,
+NMRA,2023-09-15,17.0,ok,2023-09-15,alpaca 1m
+RYZB,2023-09-15,18.0,no_daily_data,,
+CART,2023-09-19,30.0,ok,2023-09-19,alpaca 1m
+KVYO,2023-09-20,30.0,ok,2023-09-20,alpaca 1m
+SRBK,2023-09-20,10.0,ok,2023-09-20,alpaca 1m
+ANL,2023-09-29,23.0,ok,2023-09-29,alpaca 1m
+BIRK,2023-10-11,46.0,ok,2023-10-11,alpaca 1m
+ABVX,2023-10-20,11.6,ok,2023-10-20,alpaca 1m
+AIRE,2023-10-23,23.01,ok,2023-10-23,alpaca 1m
+MNR,2023-10-25,19.0,ok,2023-10-25,alpaca 1m
+LXEO,2023-11-03,11.0,ok,2023-11-03,alpaca 1m
+HG,2023-11-10,15.0,ok,2023-11-10,alpaca 1m
+CRGX,2023-11-10,15.0,no_daily_data,,
+ZKH,2023-12-15,15.5,ok,2023-12-15,alpaca 1m
+NBBK,2023-12-28,10.0,ok,2023-12-28,alpaca 1m
+SDHC,2024-01-11,21.0,ok,2024-01-11,alpaca 1m
+KSPI,2024-01-19,92.0,ok,2024-01-19,alpaca 1m
+CGON,2024-01-25,19.0,ok,2024-01-25,alpaca 1m
+AVBP,2024-01-26,18.0,ok,2024-01-26,alpaca 1m
+BTSG,2024-01-26,13.0,ok,2024-01-26,alpaca 1m
+FBLG,2024-01-31,30.0,ok,2024-01-31,alpaca 1m
+AS,2024-02-01,13.0,ok,2024-02-01,alpaca 1m
+GUTS,2024-02-02,15.0,ok,2024-02-02,alpaca 1m
+ANRO,2024-02-02,16.0,ok,2024-02-02,alpaca 1m
+AHR,2024-02-07,12.0,ok,2024-02-07,alpaca 1m
+KYTX,2024-02-08,22.0,ok,2024-02-09,alpaca 1m
+MGX,2024-02-09,15.0,ok,2024-02-09,alpaca 1m
+TBBB,2024-02-09,17.5,ok,2024-02-09,alpaca 1m
+HLXB,2024-02-09,10.0,no_daily_data,,
+ALAB,2024-03-20,36.0,ok,2024-03-20,alpaca 1m
+RDDT,2024-03-21,34.0,ok,2024-03-21,alpaca 1m
+AUNA,2024-03-22,12.0,ok,2024-03-22,alpaca 1m
+BOLD,2024-03-28,16.0,ok,2024-03-28,alpaca 1m
+CTNM,2024-04-05,16.0,ok,2024-04-05,alpaca 1m
+PACS,2024-04-11,21.0,ok,2024-04-11,alpaca 1m
+ULS,2024-04-12,28.0,ok,2024-04-12,alpaca 1m
+IBTA,2024-04-18,88.0,ok,2024-04-19,alpaca 1m
+CTRI,2024-04-18,21.0,ok,2024-04-19,alpaca 1m
+MRX,2024-04-25,19.0,ok,2024-04-25,alpaca 1m
+LOAR,2024-04-25,28.0,ok,2024-04-25,alpaca 1m
+RBRK,2024-04-25,32.0,ok,2024-04-25,alpaca 1m
+VIK,2024-05-01,24.0,ok,2024-05-01,alpaca 1m
+PAL,2024-05-09,15.0,ok,2024-05-09,alpaca 1m
+SVCO,2024-05-09,19.0,ok,2024-05-09,alpaca 1m
+ZK,2024-05-10,21.0,no_daily_data,,
+HDL,2024-05-17,19.56,ok,2024-05-17,alpaca 1m
+BOW,2024-05-23,17.0,ok,2024-05-23,alpaca 1m
+GAUZ,2024-06-06,17.0,ok,2024-06-06,alpaca 1m
+LIF,2024-06-06,27.0,ok,2024-06-06,alpaca 1m
+WAY,2024-06-07,21.5,ok,2024-06-07,alpaca 1m
+RAPP,2024-06-07,17.0,ok,2024-06-07,alpaca 1m
+PCSC,2024-06-12,10.0,no_daily_data,,
+TEM,2024-06-14,37.0,ok,2024-06-14,alpaca 1m
+WBTN,2024-06-27,21.0,ok,2024-06-27,alpaca 1m
+TBN,2024-06-27,24.0,ok,2024-06-27,alpaca 1m
+ALMS,2024-06-28,16.0,ok,2024-06-28,alpaca 1m
+LB,2024-06-28,17.0,ok,2024-06-28,alpaca 1m
+TWFG,2024-07-18,17.0,ok,2024-07-18,alpaca 1m
+ARDT,2024-07-18,16.0,ok,2024-07-18,alpaca 1m
+ARTV,2024-07-19,12.0,ok,2024-07-19,alpaca 1m
+OS,2024-07-24,20.0,no_daily_data,,
+LINE,2024-07-25,78.0,ok,2024-07-25,alpaca 1m
+CON,2024-07-25,23.5,ok,2024-07-25,alpaca 1m
+FDSB,2024-08-01,10.0,ok,2024-08-01,alpaca 1m
+EQVU,2024-08-07,10.0,no_daily_data,,
+CEP,2024-08-13,10.0,no_daily_data,,
+MBX,2024-09-13,16.0,ok,2024-09-13,alpaca 1m
+BCAX,2024-09-13,18.0,ok,2024-09-13,alpaca 1m
+ZBIO,2024-09-13,17.0,ok,2024-09-13,alpaca 1m
+BKV,2024-09-26,18.0,ok,2024-09-26,alpaca 1m
+BIOA,2024-09-26,18.0,ok,2024-09-26,alpaca 1m
+GRDN,2024-09-26,14.0,ok,2024-09-26,alpaca 1m
+FVR,2024-10-02,19.0,ok,2024-10-02,alpaca 1m
+SARO,2024-10-02,24.0,ok,2024-10-02,alpaca 1m
+FLX,2024-10-04,16.5,ok,2024-10-04,alpaca 1m
+KLC,2024-10-09,24.0,ok,2024-10-09,alpaca 1m
+CBLL,2024-10-11,17.0,ok,2024-10-11,alpaca 1m
+UPB,2024-10-11,17.0,ok,2024-10-11,alpaca 1m
+CAMP,2024-10-11,11.0,ok,2024-10-11,alpaca 1m
+FBLA,2024-10-23,10.0,ok,2024-10-23,alpaca 1m
+INGM,2024-10-24,22.0,ok,2024-10-24,alpaca 1m
+WRD,2024-10-25,15.5,ok,2024-10-25,alpaca 1m
+SEPN,2024-10-25,18.0,ok,2024-10-25,alpaca 1m
+ACOG,2024-11-12,5.75,ok,2024-11-12,alpaca 1m
+PONY,2024-11-27,13.0,ok,2024-11-27,alpaca 1m
+TTAN,2024-12-12,71.0,ok,2024-12-12,alpaca 1m
+AVR,2024-12-13,6.0,ok,2024-12-13,alpaca 1m
+CEPO,2025-01-07,10.0,ok,2025-01-07,alpaca 1m
+FLOC,2025-01-16,24.0,ok,2025-01-16,alpaca 1m
+VG,2025-01-24,25.0,ok,2025-01-30,alpaca 1m
+AAPG,2025-01-24,17.25,ok,2025-01-24,alpaca 1m
+SFD,2025-01-28,20.0,ok,2025-01-28,alpaca 1m
+BBNX,2025-01-30,17.0,ok,2025-01-30,alpaca 1m
+MAZE,2025-01-31,16.0,ok,2025-01-31,alpaca 1m
+MTSR,2025-01-31,18.0,no_daily_data,,
+INR,2025-01-31,20.0,ok,2025-01-31,alpaca 1m
+SION,2025-02-07,18.0,ok,2025-02-07,alpaca 1m
+TTAM,2025-02-07,16.0,ok,2025-02-07,alpaca 1m
+SAIL,2025-02-13,23.0,ok,2025-02-13,alpaca 1m
+KRMN,2025-02-13,22.0,ok,2025-02-13,alpaca 1m
+AARD,2025-02-13,16.0,ok,2025-02-13,alpaca 1m
+NPB,2025-02-14,14.5,ok,2025-02-18,alpaca 1m
+KMTS,2025-03-06,17.0,ok,2025-03-06,alpaca 1m
+CRWV,2025-03-28,40.0,ok,2025-03-28,alpaca 1m
+NMAX,2025-03-31,10.0,ok,2025-03-31,alpaca 1m
+SMA,2025-04-02,30.0,ok,2025-04-02,alpaca 1m
+CHA,2025-04-17,28.0,ok,2025-04-17,alpaca 1m
+CEPT,2025-05-02,10.0,no_daily_data,,
+AII,2025-05-08,16.0,ok,2025-05-08,alpaca 1m
+AHL,2025-05-08,30.0,no_daily_data,,
+ETOR,2025-05-14,52.0,ok,2025-05-14,alpaca 1m
+HNGE,2025-05-22,32.0,ok,2025-05-22,alpaca 1m
+MNTN,2025-05-22,16.0,ok,2025-05-22,alpaca 1m
+CRCL,2025-06-05,31.0,ok,2025-06-05,alpaca 1m
+OMDA,2025-06-06,19.0,ok,2025-06-06,alpaca 1m
+ASIC,2025-06-11,17.0,ok,2025-06-11,alpaca 1m
+VOYG,2025-06-11,31.0,ok,2025-06-11,alpaca 1m
+CHYM,2025-06-12,27.0,ok,2025-06-12,alpaca 1m
+AIRO,2025-06-13,10.0,ok,2025-06-13,alpaca 1m
+CAI,2025-06-18,21.0,ok,2025-06-18,alpaca 1m
+SLDE,2025-06-18,17.0,ok,2025-06-18,alpaca 1m
+CAEP,2025-06-26,10.0,no_daily_data,,
+JCAP,2025-06-26,15.0,ok,2025-06-26,alpaca 1m
+AUGO,2025-07-16,24.25,ok,2025-07-16,alpaca 1m
+NIQ,2025-07-23,21.0,ok,2025-07-23,alpaca 1m
+CARL,2025-07-23,15.0,ok,2025-07-23,alpaca 1m
+ARX,2025-07-24,21.0,ok,2025-07-24,alpaca 1m
+MH,2025-07-24,17.0,ok,2025-07-24,alpaca 1m
+AMBQ,2025-07-30,24.0,ok,2025-07-30,alpaca 1m
+SI,2025-07-31,15.0,ok,2025-07-31,alpaca 1m
+FIG,2025-07-31,33.0,cached,,
+FLY,2025-08-07,45.0,ok,2025-08-07,alpaca 1m
+WYFI,2025-08-07,17.0,ok,2025-08-07,alpaca 1m
+HTFL,2025-08-08,19.0,ok,2025-08-11,alpaca 1m
+BLSH,2025-08-13,37.0,ok,2025-08-13,alpaca 1m
+MIAX,2025-08-14,23.0,ok,2025-08-14,alpaca 1m
+CEPF,2025-08-21,10.0,ok,2025-08-21,alpaca 1m
+KLAR,2025-09-10,40.0,ok,2025-09-11,alpaca 1m
+LBRX,2025-09-11,15.0,ok,2025-09-11,alpaca 1m
+FIGR,2025-09-11,25.0,ok,2025-09-11,alpaca 1m
+LGN,2025-09-12,28.0,ok,2025-09-12,alpaca 1m
+GEMI,2025-09-12,28.0,ok,2025-09-12,alpaca 1m
+BRCB,2025-09-12,20.0,ok,2025-09-12,alpaca 1m
+VIA,2025-09-12,46.0,ok,2025-09-12,alpaca 1m
+WBI,2025-09-17,20.0,ok,2025-09-17,alpaca 1m
+STUB,2025-09-17,23.5,ok,2025-09-17,alpaca 1m
+NTSK,2025-09-18,19.0,ok,2025-09-18,alpaca 1m
+PTRN,2025-09-19,14.0,ok,2025-09-19,alpaca 1m
+NP,2025-10-01,20.0,ok,2025-10-01,alpaca 1m
+FRMI,2025-10-01,21.0,ok,2025-10-01,alpaca 1m
+CBK,2025-10-02,24.0,ok,2025-10-02,alpaca 1m
+ALH,2025-10-09,22.0,ok,2025-10-09,alpaca 1m
+PXED,2025-10-09,32.0,ok,2025-10-09,alpaca 1m
+MPLT,2025-10-27,17.0,ok,2025-10-27,alpaca 1m
+NAVN,2025-10-30,25.0,ok,2025-10-30,alpaca 1m
+BETA,2025-11-04,34.0,ok,2025-11-04,alpaca 1m
+CEPV,2025-11-04,10.0,ok,2025-11-04,alpaca 1m
+XZO,2025-11-05,21.0,ok,2025-11-05,alpaca 1m
+EVMN,2025-11-06,16.0,ok,2025-11-06,alpaca 1m
+AERO,2025-11-06,19.0,ok,2025-11-06,alpaca 1m
+BLLN,2025-11-06,60.0,ok,2025-11-06,alpaca 1m
+GLOO,2025-11-19,8.0,ok,2025-11-19,alpaca 1m
+CBC,2025-11-20,21.0,ok,2025-11-21,alpaca 1m
+HYNE,2025-12-04,10.0,ok,2025-12-04,alpaca 1m
+CDNL,2025-12-10,21.0,ok,2025-12-10,alpaca 1m
+LMRI,2025-12-11,18.5,ok,2025-12-11,alpaca 1m
+WLTH,2025-12-12,14.0,ok,2025-12-15,alpaca 1m
+ANDG,2025-12-17,16.0,ok,2025-12-17,alpaca 1m
+MDLN,2025-12-17,29.0,ok,2025-12-17,alpaca 1m
+AKTS,2026-01-09,18.0,ok,2026-01-09,alpaca 1m
+BTGO,2026-01-22,18.0,ok,2026-01-22,alpaca 1m
+EQPT,2026-01-23,24.5,ok,2026-01-23,alpaca 1m
+PPHC,2026-01-28,12.25,ok,2026-01-28,alpaca 1m
+YSS,2026-01-29,34.0,ok,2026-01-29,alpaca 1m
+LIFE,2026-01-29,19.0,ok,2026-01-29,alpaca 1m
+PICS,2026-01-29,19.0,ok,2026-01-29,alpaca 1m
+MANE,2026-02-04,17.0,ok,2026-02-04,alpaca 1m
+EIKN,2026-02-05,18.0,ok,2026-02-05,alpaca 1m
+CEPS,2026-02-05,10.0,ok,2026-02-05,alpaca 1m
+BOBS,2026-02-05,17.0,ok,2026-02-05,alpaca 1m
+FPS,2026-02-05,27.0,ok,2026-02-05,alpaca 1m
+AGMB,2026-02-06,16.0,ok,2026-02-06,alpaca 1m
+OFRM,2026-02-06,18.0,ok,2026-02-06,alpaca 1m
+SGP,2026-02-06,16.0,ok,2026-02-06,alpaca 1m
+AGBK,2026-02-11,12.0,ok,2026-02-11,alpaca 1m
+MWH,2026-02-11,25.0,ok,2026-02-12,alpaca 1m
+APC,2026-02-12,18.0,ok,2026-02-12,alpaca 1m
+SHAZ,2026-02-18,30.0,ok,2026-02-18,alpaca 1m
+GENB,2026-02-27,16.0,ok,2026-02-27,alpaca 1m
+MMED,2026-03-06,20.0,ok,2026-03-06,alpaca 1m
+PAYP,2026-03-12,16.0,ok,2026-03-12,alpaca 1m
+GMTL,2026-03-20,13.5,ok,2026-03-20,alpaca 1m
+JAN,2026-03-20,20.0,ok,2026-03-20,alpaca 1m
+HMH,2026-04-01,20.0,ok,2026-04-01,alpaca 1m
+MAIR,2026-04-16,27.0,ok,2026-04-16,alpaca 1m
+ARXS,2026-04-16,28.0,ok,2026-04-16,alpaca 1m
+AVEX,2026-04-17,20.0,ok,2026-04-17,alpaca 1m
+KLRA,2026-04-17,16.0,ok,2026-04-17,alpaca 1m
+ALMR,2026-04-17,17.0,ok,2026-04-17,alpaca 1m
+YSWY,2026-04-22,20.0,ok,2026-04-22,alpaca 1m
+NHP,2026-04-22,12.0,ok,2026-04-22,alpaca 1m
+ELMT,2026-04-23,14.0,ok,2026-04-23,alpaca 1m
+XE,2026-04-24,23.0,ok,2026-04-24,alpaca 1m
+PS,2026-04-29,50.0,ok,2026-04-29,alpaca 1m
+AVLN,2026-04-30,18.0,ok,2026-04-30,alpaca 1m
+SBMT,2026-04-30,11.5,ok,2026-04-30,alpaca 1m
+COAG,2026-05-01,18.0,ok,2026-05-01,alpaca 1m
+SPTX,2026-05-01,18.0,ok,2026-05-01,alpaca 1m
+REA,2026-05-06,19.0,ok,2026-05-06,alpaca 1m
+SUJA,2026-05-07,21.0,ok,2026-05-07,alpaca 1m
+HAWK,2026-05-07,26.0,ok,2026-05-07,alpaca 1m
+ODTX,2026-05-08,18.0,ok,2026-05-08,alpaca 1m
+MOBI,2026-05-08,15.0,ok,2026-05-08,alpaca 1m
+GMRS,2026-05-13,15.0,ok,2026-05-13,alpaca 1m
+FRVO,2026-05-13,27.0,ok,2026-05-13,alpaca 1m
+CBRS,2026-05-14,185.0,ok,2026-05-14,alpaca 1m
+EROK,2026-05-14,18.5,ok,2026-05-14,alpaca 1m
+BXDC,2026-05-14,20.0,ok,2026-05-14,alpaca 1m
+LCLN,2026-05-20,20.0,ok,2026-05-20,alpaca 1m
+RACC,2026-05-20,10.0,ok,2026-05-20,alpaca 1m
+AADX,2026-06-03,20.0,ok,2026-06-03,alpaca 1m
+INIO,2026-06-04,27.0,ok,2026-06-08,alpaca 1m
+QNT,2026-06-04,60.0,ok,2026-06-04,alpaca 1m
+SSMR,2026-06-04,13.5,ok,2026-06-04,alpaca 1m
+LFTO,2026-06-04,23.0,ok,2026-06-04,alpaca 1m
+WHK,2026-06-09,26.0,ok,2026-06-09,alpaca 1m
+PBLS,2026-06-10,20.0,ok,2026-06-10,alpaca 1m
+EROC,2026-06-10,21.5,ok,2026-06-10,alpaca 1m
+FRBT,2026-06-11,18.0,ok,2026-06-11,alpaca 1m
+SPCX,2026-06-12,135.0,ok,2026-06-12,alpaca 1m
+CAES,2026-06-17,10.0,ok,2026-06-17,alpaca 1m
+KARD,2026-06-18,16.0,ok,2026-06-18,alpaca 1m
+FCBM,2026-06-18,12.5,ok,2026-06-18,alpaca 1m
+DSC,2026-06-25,17.0,ok,2026-06-25,alpaca 1m
+DPC,2026-06-25,33.0,ok,2026-06-25,alpaca 1m
+SIND,2026-06-26,12.0,ok,2026-06-26,alpaca 1m
+BSP,2026-07-01,29.0,ok,2026-07-01,alpaca 1m
+ITG,2026-07-01,16.0,ok,2026-07-01,alpaca 1m
+LIME,2026-07-01,25.0,ok,2026-07-01,alpaca 1m
+SKHY,2026-07-10,149.0,ok,2026-07-10,alpaca 1m
+RACD,2026-07-13,10.0,ok,2026-07-13,alpaca 1m
+STDN,2026-07-16,15.0,ok,2026-07-16,alpaca 1m
+CSQR,2026-07-16,21.0,ok,2026-07-16,alpaca 1m
+SCTX,2026-07-24,15.0,ok,2026-07-27,alpaca 1m
+REF,2026-07-30,15.0,ok,2026-07-30,alpaca 1m
+JMKE,2026-07-30,23.0,ok,2026-07-30,alpaca 1m
+APMD,2026-07-31,16.0,ok,2026-07-31,alpaca 1m
+ATTO,2026-08-05,17.0,ok,2026-08-05,alpaca 1m
+BRVE,2026-08-06,18.0,ok,2026-08-06,alpaca 1m
+LTGO,2026-08-07,18.0,ok,2026-08-07,alpaca 1m
+BLSM,2026-08-07,16.0,ok,2026-08-07,alpaca 1m
+FOIL,2026-08-12,22.0,ok,2026-08-12,alpaca 1m
+VOGX,2026-08-12,13.0,ok,2026-08-12,alpaca 1m
+LYNX,2026-08-19,17.5,ok,2026-08-19,alpaca 1m
+OIG,2026-09-18,12.0,ok,2026-09-18,alpaca 1m
+ETRA,2026-09-18,15.0,ok,2026-09-18,alpaca 1m
+ADRX,2026-09-25,17.0,ok,2026-09-25,alpaca 1m
+ACCV,2026-09-30,18.0,ok,2026-10-06,alpaca 1m
+TRXB,2026-10-09,14.0,ok,2026-10-09,alpaca 1m
+IAM,2026-10-15,16.0,cached,,
+CTY,2026-10-16,18.0,cached,,
+LYCA,2026-10-23,18.0,cached,,
+BBTX,2026-10-30,16.0,cached,,
+ASPE,2026-10-30,15.0,cached,,
+NARA,2026-11-02,10.0,cached,,
