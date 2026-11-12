@@ -11,6 +11,7 @@ from src.fetcher import Fetcher
 from src.pops import Pops
 from src.sources.alphavantage import AlphaVantage
 from src.sources.nasdaq import Nasdaq
+from src.sources.sectors import Sectors
 
 
 class App:
@@ -112,3 +113,7 @@ class App:
         status = pd.DataFrame(results)
         status.to_csv(config.data_dir / "fetch_status.csv", index=False)
         print(f"\nDone. Status counts:\n{status['status'].value_counts().to_string()}")
+
+        Sectors(config).fetch(
+            ipos[["symbol", "company"]].to_dict("records"), args.refresh
+        )
