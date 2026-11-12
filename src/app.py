@@ -9,6 +9,7 @@ import pandas as pd
 from src.config import Config
 from src.fetcher import Fetcher
 from src.pops import Pops
+from src.sources.alpaca import Alpaca
 from src.sources.alphavantage import AlphaVantage
 from src.sources.nasdaq import Nasdaq
 from src.sources.sectors import Sectors
@@ -91,7 +92,11 @@ class App:
                 "ALPHAVANTAGE_API_KEY not set: IPOs over ~2 years old get daily only."
             )
 
-        fetcher = Fetcher(config, alphavantage, args.refresh)
+        alpaca = Alpaca(config) if config.alpaca_key and config.alpaca_secret else None
+        if alpaca is None:
+            print("ALPACA_API_KEY not set: 1-minute bars only for IPOs under ~28 days.")
+
+        fetcher = Fetcher(config, alphavantage, args.refresh, alpaca)
         results = []
         for index, (_, ipo) in enumerate(ipos.iterrows(), 1):
             try:

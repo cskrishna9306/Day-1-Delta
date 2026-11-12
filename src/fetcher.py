@@ -6,6 +6,7 @@ import pandas as pd
 
 # Import custom packages
 from src.config import Config
+from src.sources.alpaca import Alpaca
 from src.sources.alphavantage import AlphaVantage, QuotaExceededError
 from src.sources.yahoo import Yahoo
 
@@ -23,11 +24,16 @@ class Fetcher:
     """
 
     def __init__(
-        self, config: Config, alphavantage: AlphaVantage | None, refresh: bool
+        self,
+        config: Config,
+        alphavantage: AlphaVantage | None,
+        refresh: bool,
+        alpaca: Alpaca | None = None,
     ):
         """
         Initialize the Fetcher object with the settings and optional sources.
         """
+        self.alpaca = alpaca
         self.alphavantage = alphavantage
         self.refresh = refresh
         self.daily_dir = config.data_dir / "daily"
@@ -54,8 +60,11 @@ class Fetcher:
         }
         daily_path = self.daily_dir / f"{symbol}.csv"
         intraday_path = self.intraday_dir / f"{symbol}.csv"
-        if not self.refresh and daily_path.exists() and intraday_path.exists():
-            return {**status, "status": "cached"}
+        if not self.refresh and daily_path.exists():
+            if intraday_path.exists() and not self.upgradable(intraday_path):
+                return {**status, "status": "cached"}
+            if self.alpaca is not None:
+                return self.upgrade(ipo, status, daily_path, intraday_path)
 
         # Two weeks before pricing exposes a ticker previously used by another
         # company; five weeks after covers the first week plus slack.
@@ -123,6 +132,13 @@ class Fetcher:
         age = (date.today() - first).days
         end = last + timedelta(days=1)
 
+        if self.alpaca is not None:
+            bars = self.session(
+                self.alpaca.minutes(yahoo.symbol, trade_days), trade_days, offer_price
+            )
+            if not bars.empty:
+                return bars.assign(source="alpaca", interval="1m"), None
+
         if age <= Yahoo.MAX_AGE_1M:
             source, interval = "yahoo", "1m"
             bars = yahoo.history(first, end, "1m")
@@ -145,6 +161,55 @@ class Fetcher:
         if bars.empty:
             return None, f"{source} {interval} returned no bars."
         return bars.assign(source=source, interval=interval), None
+
+    def upgradable(self, intraday_path) -> bool:
+        """
+        Routine responsible for spotting stored intraday bars a finer source can beat.
+
+        Args:
+            intraday_path (Path): The IPO's stored intraday bars.
+
+        Returns:
+            bool: Whether Alpaca is configured and the stored bars are coarser
+                than 1 minute.
+        """
+        if self.alpaca is None:
+            return False
+        interval = pd.read_csv(intraday_path, usecols=["interval"], nrows=1)
+        return interval.empty or interval["interval"].iloc[0] != "1m"
+
+    def upgrade(self, ipo: pd.Series, status: dict, daily_path, intraday_path) -> dict:
+        """
+        Routine responsible for replacing coarse intraday bars with Alpaca 1-minute
+        bars, reusing the stored daily bars instead of fetching them again.
+
+        Args:
+            ipo (pd.Series): One row of the IPO universe.
+            status (dict): The fetch outcome so far.
+            daily_path (Path): The IPO's stored daily bars.
+            intraday_path (Path): Where the intraday bars are written.
+
+        Returns:
+            dict: The fetch outcome, recorded in fetch_status.csv.
+        """
+        daily = pd.read_csv(daily_path, index_col="date")
+        first_trade = pd.Timestamp(daily["first_trade_date"].iloc[0]).date()
+        days = sorted({pd.Timestamp(day).date() for day in daily.index})
+        trade_days = [day for day in days if day >= first_trade][:2]
+        status = {**status, "first_trade_date": first_trade}
+
+        bars = self.session(
+            self.alpaca.minutes(ipo["symbol"], trade_days),
+            trade_days,
+            ipo["offer_price"],
+        )
+        if bars.empty:
+            note = "alpaca 1m returned no bars; kept the existing intraday bars."
+            return {**status, "status": "cached", "note": note}
+        bars = bars.assign(source="alpaca", interval="1m")
+        bars.index.name = "timestamp"
+        bars.to_csv(intraday_path)
+        return {**status, "status": "ok", "intraday_source": "alpaca 1m"}
 
     @staticmethod
     def session(
