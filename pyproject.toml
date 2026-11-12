@@ -1,0 +1,19 @@
+[project]
+name = "day-1-delta"
+version = "0.1.0"
+description = "Measure IPO pops over the first hour, five hours, day, and week of trading"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.0",
+    "pydantic>=2.12",
+    "pydantic-settings>=2.11",
+    "requests>=2.32",
+    "yfinance>=1.0",
+]
+
+[tool.ruff]
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
