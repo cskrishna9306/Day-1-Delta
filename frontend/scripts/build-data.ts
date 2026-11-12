@@ -79,7 +79,11 @@ function intraday(symbol: string): RawIntraday | null {
     const end = Math.min(b.at.min + step, CLOSE);
     points.push({ m: elapsed(b.at.date, end), p: Math.round(b.close * 1e4) / 1e4, t: `${b.at.date} ${hhmm(end)}` });
   }
-  return { interval_min: step, source: rows[0].source ?? "", day1_minutes: day1Len, bars: points };
+  // The charts don't need every minute across two sessions: keep full detail for the
+  // first hour (the 1, 5, 30 and 60 minute windows), then one point every 5 minutes.
+  // Pops are computed by the tracker from the full bars, so no figure depends on this.
+  const thinned = points.filter((p, i) => i === points.length - 1 || p.m <= 60 || p.m % 5 === 0);
+  return { interval_min: step, source: rows[0].source ?? "", day1_minutes: day1Len, bars: thinned };
 }
 
 function main() {
