@@ -40,7 +40,7 @@ export default function App() {
     <>
       <header className="masthead">
         <div className="brand">
-          <h1>Day 1 Delta</h1>
+          <h1>IPO Pop</h1>
           <p className="tagline">How far each IPO moved from its offer price in its first hours, day and week of trading.</p>
         </div>
         <p className="asof">{ok ? (ok.sample ? "Sample data" : `Data as of ${fmtDate(ok.asOf)}`) : ""}</p>

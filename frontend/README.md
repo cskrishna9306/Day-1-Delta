@@ -1,4 +1,4 @@
-# Day 1 Delta: frontend
+# IPO Pop: frontend
 
 A static site built with React, TypeScript and Vite. Charts use D3 scales and paths
 rendered by React, and the company search uses Headless UI's Combobox.
