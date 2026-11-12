@@ -1,7 +1,7 @@
 /**
  * Assemble the site's one data file from the tracker's output.
  *
- * Reads   ../data/pops.json                 pop values, flags and stats (computed by the tracker)
+ * Reads   ../data/pops.json                 pop values, flags, sectors and stats (computed by the tracker)
  *         ../data/daily/{SYMBOL}.csv        daily bars, for the 1-week line
  *         ../data/intraday/{SYMBOL}.csv     first-two-session bars, for the 1 hr / 5 hr / 1 day lines
  * Writes  public/data/ipos.json             served as a static file next to the bundle
@@ -118,6 +118,8 @@ function main() {
       series,
       // An unreliable opening bar would draw a misleading path; leave it out.
       intraday: truthy(ipo.intraday_open_mismatch) ? null : intraday(symbol),
+      sector: ipo.sector ?? null,
+      industry: ipo.industry ?? null,
     });
   }
 
@@ -128,6 +130,9 @@ function main() {
     generated_at: pops.generated_at ?? new Date().toISOString(),
     horizons: unprefix<string>(pops.horizons) as Payload["horizons"],
     stats: unprefix<Stat>(pops.stats) as Payload["stats"],
+    sector_stats: Object.fromEntries(
+      Object.entries((pops.sector_stats ?? {}) as Record<string, Record<string, Stat>>).map(([sector, s]) => [sector, unprefix<Stat>(s)]),
+    ) as Payload["sector_stats"],
     ipos: out,
   };
   mkdirSync(dirname(OUT), { recursive: true });

@@ -25,6 +25,9 @@ export interface RawIpo {
   pops?: Record<PopKey, number | null>;
   series: { date: string; close: number }[];
   intraday: RawIntraday | null;
+  /** Yahoo GICS-like sector, e.g. "Technology"; null when unknown */
+  sector?: string | null;
+  industry?: string | null;
 }
 
 /** Precomputed by the tracker per horizon, excluding reuse-suspect rows. Values are % vs offer. */
@@ -40,6 +43,8 @@ export interface Payload {
   /** keyed by PopKey (e.g. "1d"), in the tracker's order */
   horizons: Partial<Record<PopKey, string>>;
   stats: Partial<Record<PopKey, Stat>>;
+  /** the same stats per sector; IPOs without a sector are under "Unknown" */
+  sector_stats: Record<string, Partial<Record<PopKey, Stat>>>;
   ipos: RawIpo[];
 }
 
@@ -57,6 +62,8 @@ export interface Ipo {
   ticker: string;
   name: string;
   exchange: string;
+  sector: string;
+  industry: string | null;
   date: Date;
   offer: number;
   day1Open: number | null;

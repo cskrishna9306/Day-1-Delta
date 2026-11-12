@@ -9,13 +9,26 @@ export const HORIZONS: Horizon[] = [
 ];
 export const HORIZON: Record<HorizonId, Horizon> = Object.fromEntries(HORIZONS.map((h) => [h.id, h])) as Record<HorizonId, Horizon>;
 
+/** Matches the tracker's bucket for IPOs without a sector. */
+export const UNKNOWN_SECTOR = "Unknown";
+export const ALL_SECTORS = "All";
+
+/** Sectors with their IPO counts, largest first; "Unknown" always last. */
+export function sectorsOf(ipos: Ipo[]) {
+  const counts = new Map<string, number>();
+  for (const d of ipos) counts.set(d.sector, (counts.get(d.sector) ?? 0) + 1);
+  return [...counts]
+    .map(([name, count]) => ({ name, count }))
+    .sort((a, b) => Number(a.name === UNKNOWN_SECTOR) - Number(b.name === UNKNOWN_SECTOR) || b.count - a.count || a.name.localeCompare(b.name));
+}
+
 /* ---------- loading ---------- */
 
 /** The one file the site reads: data/ipos.json, next to index.html. */
 const DATA_URL = `${import.meta.env.BASE_URL}data/ipos.json`;
 
 export type Loaded =
-  | { status: "ok"; ipos: Ipo[]; stats: Payload["stats"]; asOf: Date; sample: boolean }
+  | { status: "ok"; ipos: Ipo[]; stats: Payload["stats"]; sectorStats: Payload["sector_stats"]; asOf: Date; sample: boolean }
   | { status: "error"; message: string };
 
 export async function loadData(): Promise<Loaded> {
@@ -23,7 +36,7 @@ export async function loadData(): Promise<Loaded> {
     const res = await fetch(DATA_URL, { cache: "no-cache" });
     if (res.ok) {
       const raw = (await res.json()) as Payload;
-      return { status: "ok", ipos: normalize(raw), stats: raw.stats ?? {}, asOf: parseDate(raw.generated_at), sample: false };
+      return { status: "ok", ipos: normalize(raw), stats: raw.stats ?? {}, sectorStats: raw.sector_stats ?? {}, asOf: parseDate(raw.generated_at), sample: false };
     }
   } catch {
     /* handled below */
@@ -32,7 +45,7 @@ export async function loadData(): Promise<Loaded> {
   if (import.meta.env.DEV) {
     const { samplePayload } = await import("./sample");
     const raw = samplePayload();
-    return { status: "ok", ipos: normalize(raw), stats: raw.stats ?? {}, asOf: parseDate(raw.generated_at), sample: true };
+    return { status: "ok", ipos: normalize(raw), stats: raw.stats ?? {}, sectorStats: raw.sector_stats ?? {}, asOf: parseDate(raw.generated_at), sample: true };
   }
   return { status: "error", message: "IPO data couldn't be loaded. Reload the page to try again." };
 }
@@ -71,6 +84,8 @@ export function normalize(raw: Payload): Ipo[] {
         ticker: String(d.ticker).toUpperCase(),
         name: d.name || d.ticker,
         exchange: d.exchange ?? "",
+        sector: d.sector || UNKNOWN_SECTOR,
+        industry: d.industry ?? null,
         date: parseDate(d.ipo_date),
         offer,
         day1Open,

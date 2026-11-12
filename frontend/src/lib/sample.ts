@@ -15,6 +15,9 @@ export function samplePayload(): Payload {
     return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
   };
 
+  const SECTORS = ["Technology", "Healthcare", "Financial Services", "Technology", "Energy", "Industrials", "Technology",
+    "Technology", "Consumer Defensive", "Industrials", "Financial Services", "Technology", "Consumer Cyclical",
+    "Consumer Cyclical", "Technology", "Basic Materials", "Healthcare", "Communication Services"];
   const companies: [string, string, string][] = [
     ["QLMN", "Quillmont Robotics", "NASDAQ"], ["HSPR", "Hesper Bio", "NASDAQ"],
     ["ORVO", "Orvo Payments", "NYSE"], ["TNDL", "Tindall Energy Storage", "NYSE"],
@@ -81,6 +84,7 @@ export function samplePayload(): Payload {
     }
 
     return {
+      sector: SECTORS[i], industry: null,
       ticker, name, exchange, ipo_date: iso(date), ipo_price, day1_open, day1_close, series,
       intraday: { interval_min: 5, source: "sample", day1_minutes: day1Minutes, bars },
     };
@@ -101,16 +105,21 @@ export function samplePayload(): Payload {
   };
   for (const ipo of ipos) ipo.pops = Object.fromEntries(POP_KEYS.map((k) => [k, at(ipo, k)])) as Record<PopKey, number | null>;
 
-  const stats: Partial<Record<PopKey, Stat>> = {};
-  for (const k of POP_KEYS) {
-    const v = ipos.map((i) => i.pops![k]).filter((x): x is number => x != null).sort((a, b) => a - b);
-    const q = (p: number) => (v.length ? v[Math.min(v.length - 1, Math.floor(p * (v.length - 1) + 0.5))] : null);
-    stats[k] = { count: v.length, mean: v.length ? v.reduce((a, b) => a + b, 0) / v.length : null, median: q(0.5), p95: q(0.95) };
-  }
+  const statsOf = (group: RawIpo[]) => {
+    const out: Partial<Record<PopKey, Stat>> = {};
+    for (const k of POP_KEYS) {
+      const v = group.map((i) => i.pops![k]).filter((x): x is number => x != null).sort((a, b) => a - b);
+      const q = (p: number) => (v.length ? v[Math.min(v.length - 1, Math.floor(p * (v.length - 1) + 0.5))] : null);
+      out[k] = { count: v.length, mean: v.length ? v.reduce((a, b) => a + b, 0) / v.length : null, median: q(0.5), p95: q(0.95) };
+    }
+    return out;
+  };
+  const stats = statsOf(ipos);
+  const sector_stats = Object.fromEntries([...new Set(SECTORS)].map((s) => [s, statsOf(ipos.filter((i) => i.sector === s))]));
   const horizons: Partial<Record<PopKey, string>> = {
     open: "Opening trade", "1m": "First minute", "5m": "First 5 minutes", "30m": "First 30 minutes",
     "1h": "First hour", "5h": "First 5 hours", "1d": "First day", "1w": "First week",
   };
 
-  return { generated_at: today.toISOString(), horizons, stats, ipos };
+  return { generated_at: today.toISOString(), horizons, stats, sector_stats, ipos };
 }
