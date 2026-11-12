@@ -23,7 +23,7 @@ function xTicks(h: Horizon, xMax: number, W: number) {
   if (h.kind === "daily") {
     return [0, 1, 2, 3, 4, 5].filter((t) => t <= xMax).map((t) => ({ x: t, label: t === 0 ? "Open" : `${W < 520 ? "D" : "Day "}${t}` }));
   }
-  let step = xMax <= 60 ? 15 : 60;
+  let step = xMax <= 1 ? 1 : xMax <= 5 ? 1 : xMax <= 30 ? 5 : xMax <= 60 ? 15 : 60;
   if (W < 520 && xMax > 240) step = 120;
   const out = [];
   for (let t = 0; t <= xMax + 1e-6; t += step) out.push({ x: t, label: fmtElapsed(t) });

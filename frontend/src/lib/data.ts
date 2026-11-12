@@ -2,6 +2,9 @@ import type { Horizon, HorizonId, Ipo, PathPt, Payload, PopKey, Stat } from "../
 import { parseDate } from "./format";
 
 export const HORIZONS: Horizon[] = [
+  { id: "1m", label: "1 min", kind: "intraday", minutes: 1, phrase: "a minute after their first trade" },
+  { id: "5m", label: "5 min", kind: "intraday", minutes: 5, phrase: "five minutes after their first trade" },
+  { id: "30m", label: "30 min", kind: "intraday", minutes: 30, phrase: "30 minutes after their first trade" },
   { id: "1h", label: "1 hr", kind: "intraday", minutes: 60, phrase: "an hour after their first trade" },
   { id: "5h", label: "5 hr", kind: "intraday", minutes: 300, phrase: "five trading hours after their first trade" },
   { id: "1d", label: "1 day", kind: "intraday", minutes: "day1", phrase: "at the day-one close" },

@@ -1,6 +1,6 @@
 export type PopKey = "open" | "1m" | "5m" | "30m" | "1h" | "5h" | "1d" | "1w";
 export const POP_KEYS: PopKey[] = ["open", "1m", "5m", "30m", "1h", "5h", "1d", "1w"];
-export type HorizonId = "1h" | "5h" | "1d" | "1w";
+export type HorizonId = "1m" | "5m" | "30m" | "1h" | "5h" | "1d" | "1w";
 export type SortId = "date" | "best" | "worst";
 
 /* ---------- public/data/ipos.json ---------- */
